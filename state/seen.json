@@ -24,10 +24,10 @@
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 4,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-11-17",
-    "streak": 4
+    "last_seen": "2026-12-05",
+    "streak": 1
    },
    "Comfy-Org/ComfyUI": {
     "best_rank": 4,
@@ -133,6 +133,13 @@
     "first_seen": "2026-10-28",
     "last_seen": "2026-11-01",
     "streak": 5
+   },
+   "Infisical/infisical": {
+    "best_rank": 7,
+    "days": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "streak": 1
    },
    "JetBrains/thinkrail": {
     "best_rank": 1,
@@ -325,10 +332,10 @@
    },
    "TauricResearch/TradingAgents": {
     "best_rank": 2,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-10-26",
-    "last_seen": "2026-10-27",
-    "streak": 2
+    "last_seen": "2026-12-05",
+    "streak": 1
    },
    "Tencent/LoopForge": {
     "best_rank": 4,
@@ -364,6 +371,13 @@
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-04",
     "streak": 15
+   },
+   "Universidade-Livre/ciencia-da-computacao": {
+    "best_rank": 5,
+    "days": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "streak": 1
    },
    "Usagi-org/ai-goofish-monitor": {
     "best_rank": 4,
@@ -427,6 +441,13 @@
     "first_seen": "2026-10-10",
     "last_seen": "2026-11-18",
     "streak": 5
+   },
+   "andrewyng/openworker": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "streak": 1
    },
    "android/skills": {
     "best_rank": 7,
@@ -561,6 +582,13 @@
     "last_seen": "2026-10-14",
     "streak": 3
    },
+   "bitcoin/bitcoin": {
+    "best_rank": 2,
+    "days": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "streak": 1
+   },
    "block/buzz": {
     "best_rank": 8,
     "days": 1,
@@ -647,10 +675,10 @@
    },
    "cursor/plugins": {
     "best_rank": 2,
-    "days": 19,
+    "days": 20,
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-04",
-    "streak": 17
+    "last_seen": "2026-12-05",
+    "streak": 18
    },
    "debpalash/VoiceStudio": {
     "best_rank": 2,
@@ -1010,10 +1038,10 @@
     "streak": 1
    },
    "mattpocock/skills": {
-    "best_rank": 2,
-    "days": 14,
+    "best_rank": 1,
+    "days": 15,
     "first_seen": "2026-10-07",
-    "last_seen": "2026-11-11",
+    "last_seen": "2026-12-05",
     "streak": 1
    },
    "max-sixty/worktrunk": {
@@ -1310,6 +1338,13 @@
     "last_seen": "2026-11-11",
     "streak": 1
    },
+   "ravindu644/Droidspaces-OSS": {
+    "best_rank": 6,
+    "days": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "streak": 1
+   },
    "react/react": {
     "best_rank": 6,
     "days": 1,
@@ -1449,6 +1484,13 @@
     "first_seen": "2026-10-05",
     "last_seen": "2026-11-05",
     "streak": 7
+   },
+   "thesysdev/openui": {
+    "best_rank": 3,
+    "days": 1,
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "streak": 1
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
