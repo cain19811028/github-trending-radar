@@ -10,9 +10,16 @@
    },
    "Alishahryar1/free-claude-code": {
     "best_rank": 9,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-10-13",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-06",
+    "streak": 1
+   },
+   "ArnasDon/wacrm": {
+    "best_rank": 14,
+    "days": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
     "streak": 1
    },
    "BerriAI/litellm": {
@@ -24,10 +31,10 @@
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 4,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-05",
-    "streak": 1
+    "last_seen": "2026-12-06",
+    "streak": 2
    },
    "Comfy-Org/ComfyUI": {
     "best_rank": 4,
@@ -135,11 +142,11 @@
     "streak": 5
    },
    "Infisical/infisical": {
-    "best_rank": 7,
-    "days": 1,
+    "best_rank": 1,
+    "days": 2,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "streak": 1
+    "last_seen": "2026-12-06",
+    "streak": 2
    },
    "JetBrains/thinkrail": {
     "best_rank": 1,
@@ -252,6 +259,13 @@
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-16",
     "streak": 2
+   },
+   "Niko1221/Strata": {
+    "best_rank": 6,
+    "days": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "streak": 1
    },
    "Nutlope/hallmark": {
     "best_rank": 1,
@@ -384,6 +398,13 @@
     "days": 2,
     "first_seen": "2026-11-04",
     "last_seen": "2026-11-06",
+    "streak": 1
+   },
+   "VoltAgent/awesome-design-md": {
+    "best_rank": 13,
+    "days": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
     "streak": 1
    },
    "XiaoYouChR/Ghost-Downloader-3": {
@@ -584,10 +605,10 @@
    },
    "bitcoin/bitcoin": {
     "best_rank": 2,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "streak": 1
+    "last_seen": "2026-12-06",
+    "streak": 2
    },
    "block/buzz": {
     "best_rank": 8,
@@ -675,10 +696,10 @@
    },
    "cursor/plugins": {
     "best_rank": 2,
-    "days": 20,
+    "days": 21,
     "first_seen": "2026-10-17",
-    "last_seen": "2026-12-05",
-    "streak": 18
+    "last_seen": "2026-12-06",
+    "streak": 19
    },
    "debpalash/VoiceStudio": {
     "best_rank": 2,
@@ -750,6 +771,13 @@
     "last_seen": "2026-10-23",
     "streak": 1
    },
+   "figma/mcp-server-guide": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "streak": 1
+   },
    "firecrawl/firecrawl": {
     "best_rank": 6,
     "days": 15,
@@ -807,10 +835,10 @@
     "streak": 1
    },
    "ggml-org/llama.cpp": {
-    "best_rank": 13,
-    "days": 1,
+    "best_rank": 7,
+    "days": 2,
     "first_seen": "2026-11-13",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-06",
     "streak": 1
    },
    "github/spec-kit": {
@@ -939,6 +967,13 @@
     "last_seen": "2026-11-19",
     "streak": 1
    },
+   "jundot/omlx": {
+    "best_rank": 2,
+    "days": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "streak": 1
+   },
    "kajisho5/ffmpeg-skill": {
     "best_rank": 14,
     "days": 1,
@@ -1039,10 +1074,10 @@
    },
    "mattpocock/skills": {
     "best_rank": 1,
-    "days": 15,
+    "days": 16,
     "first_seen": "2026-10-07",
-    "last_seen": "2026-12-05",
-    "streak": 1
+    "last_seen": "2026-12-06",
+    "streak": 2
    },
    "max-sixty/worktrunk": {
     "best_rank": 2,
@@ -1487,10 +1522,10 @@
    },
    "thesysdev/openui": {
     "best_rank": 3,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "streak": 1
+    "last_seen": "2026-12-06",
+    "streak": 2
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
@@ -1539,6 +1574,13 @@
     "days": 1,
     "first_seen": "2026-10-10",
     "last_seen": "2026-10-10",
+    "streak": 1
+   },
+   "unslothai/unsloth": {
+    "best_rank": 3,
+    "days": 1,
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
     "streak": 1
    },
    "vercel-labs/agent-browser": {
