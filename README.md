@@ -1,49 +1,50 @@
-# 🔭 GitHub Trending Radar — 2026-12-06
+# 🔭 GitHub Trending Radar — 2026-12-07
 
-14 trending · 12 AI-related · 6 new today
+12 trending · 10 AI-related · 3 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | 🤖 [jundot/omlx](https://github.com/jundot/omlx) | Python | +81 / 24,473 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed f… |
-| 3 | 🤖 [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +181 / 81,198 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-… |
-| 6 | 🤖 [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +804 / 51,971 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Stra… |
-| 11 | 🤖 [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Python | +14 / 2,390 | A guide on how to use the Figma MCP server |
-| 13 | 🤖 [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | — | +1,600 / 134,768 | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into y… |
-| 14 | 🤖 [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | TypeScript | +167 / 3,262 | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadc… |
+| 5 | 🤖 [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +304 / 3,392 | Local inference engine optimized for NVIDIA Blackwell |
+| 8 | 🤖 [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +2,723 / 7,263 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure… |
+| 12 | 🤖 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +73 / 7,789 | Autonomous Hacking Agent for Red Team |
 
 ## 🚀 Breakouts
 
-_None today._
+| Repo | Language | ⭐ Today / Total | Why | Description |
+|---|---|---|---|---|
+| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +2,723 / 7,263 | +37% in a day | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure… |
+| [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | TypeScript | +357 / 3,569 | +10% in a day | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadc… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +499 / 31,954 | Infisical is the open-source platform for securing secrets, certificates, access, and AI … |
-| 2 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +81 / 24,473 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed f… |
-| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +181 / 81,198 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-… |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,125 / 340,460 | Skills for Real Engineers. Straight from my .agents directory. |
-| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +804 / 51,971 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Stra… |
-| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | C++ | +173 / 137,624 | LLM inference in C/C++ |
-| 9 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +964 / 18,193 | The Open Standard for Generative UI |
-| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | +397 / 77,249 | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for… |
-| 11 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | Python | +14 / 2,390 | A guide on how to use the Figma MCP server |
-| 12 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +345 / 60,972 | Chrome DevTools for coding agents |
-| 13 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | — | +1,600 / 134,768 | A collection of DESIGN.md files analysis by popular brand design systems. Drop one into y… |
-| 14 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | TypeScript | +167 / 3,262 | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadc… |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | C++ | +1,170 / 53,771 | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Stra… |
+| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Python | +306 / 24,749 | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed f… |
+| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | C++ | +304 / 3,392 | Local inference engine optimized for NVIDIA Blackwell |
+| 6 | [Infisical/infisical](https://github.com/Infisical/infisical) | TypeScript | +702 / 32,568 | Infisical is the open-source platform for securing secrets, certificates, access, and AI … |
+| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | +405 / 61,327 | Chrome DevTools for coding agents |
+| 8 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | +2,723 / 7,263 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure… |
+| 9 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +476 / 81,649 | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-… |
+| 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +1,056 / 19,258 | The Open Standard for Generative UI |
+| 11 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | TypeScript | +357 / 3,569 | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadc… |
+| 12 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +73 / 7,789 | Autonomous Hacking Agent for Red Team |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +307 / 91,302 | Bitcoin Core integration/staging tree |
-| 8 | [cursor/plugins](https://github.com/cursor/plugins) | TypeScript | +274 / 21,891 | Cursor plugin specification and official plugins |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | C++ | +276 / 91,683 | Bitcoin Core integration/staging tree |
+| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Python | +427 / 21,343 |  |
 
 ## 📌 On a Streak
 
-- [cursor/plugins](https://github.com/cursor/plugins) — 19 days in a row (21 days total, best rank #2)
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) — 3 days in a row (3 days total, best rank #2)
+- [Infisical/infisical](https://github.com/Infisical/infisical) — 3 days in a row (3 days total, best rank #1)
+- [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — 3 days in a row (7 days total, best rank #4)
+- [thesysdev/openui](https://github.com/thesysdev/openui) — 3 days in a row (3 days total, best rank #3)
 
 ---
 
