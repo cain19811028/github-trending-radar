@@ -31,17 +31,17 @@
    },
    "BitterSecurity/Decepticon": {
     "best_rank": 12,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "streak": 1
+    "last_seen": "2026-12-08",
+    "streak": 2
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 4,
-    "days": 7,
+    "days": 8,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-07",
-    "streak": 3
+    "last_seen": "2026-12-08",
+    "streak": 4
    },
    "Comfy-Org/ComfyUI": {
     "best_rank": 4,
@@ -150,10 +150,10 @@
    },
    "Infisical/infisical": {
     "best_rank": 1,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "streak": 3
+    "last_seen": "2026-12-08",
+    "streak": 4
    },
    "JetBrains/thinkrail": {
     "best_rank": 1,
@@ -269,10 +269,10 @@
    },
    "Niko1221/Strata": {
     "best_rank": 1,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
-    "streak": 2
+    "last_seen": "2026-12-08",
+    "streak": 3
    },
    "Nutlope/hallmark": {
     "best_rank": 1,
@@ -324,11 +324,11 @@
     "streak": 3
    },
    "RinDig/icm-architect": {
-    "best_rank": 8,
-    "days": 1,
+    "best_rank": 1,
+    "days": 2,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "streak": 1
+    "last_seen": "2026-12-08",
+    "streak": 2
    },
    "Robbyant/lingbot-map": {
     "best_rank": 10,
@@ -582,6 +582,13 @@
     "last_seen": "2026-11-19",
     "streak": 1
    },
+   "avelino/awesome-go": {
+    "best_rank": 14,
+    "days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "streak": 1
+   },
    "aws/agent-toolkit-for-aws": {
     "best_rank": 3,
     "days": 1,
@@ -619,10 +626,10 @@
    },
    "bitcoin/bitcoin": {
     "best_rank": 2,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "streak": 3
+    "last_seen": "2026-12-08",
+    "streak": 4
    },
    "block/buzz": {
     "best_rank": 8,
@@ -799,6 +806,13 @@
     "last_seen": "2026-12-04",
     "streak": 15
    },
+   "flectar/mail": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "streak": 1
+   },
    "floci-io/floci": {
     "best_rank": 4,
     "days": 3,
@@ -960,6 +974,13 @@
     "last_seen": "2026-10-15",
     "streak": 1
    },
+   "jackwener/OpenCLI": {
+    "best_rank": 12,
+    "days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "streak": 1
+   },
    "jbiaojerry/ebook-treasure-chest": {
     "best_rank": 9,
     "days": 1,
@@ -969,10 +990,10 @@
    },
    "jesdga95/basalt": {
     "best_rank": 5,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "streak": 1
+    "last_seen": "2026-12-08",
+    "streak": 2
    },
    "jingyaogong/minimind": {
     "best_rank": 4,
@@ -990,10 +1011,10 @@
    },
    "jundot/omlx": {
     "best_rank": 2,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
-    "streak": 2
+    "last_seen": "2026-12-08",
+    "streak": 3
    },
    "kajisho5/ffmpeg-skill": {
     "best_rank": 14,
@@ -1044,6 +1065,13 @@
     "last_seen": "2026-11-15",
     "streak": 2
    },
+   "lukasz-madon/awesome-remote-job": {
+    "best_rank": 10,
+    "days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "streak": 1
+   },
    "luongnv89/claude-howto": {
     "best_rank": 5,
     "days": 2,
@@ -1070,6 +1098,13 @@
     "days": 2,
     "first_seen": "2026-10-29",
     "last_seen": "2026-10-31",
+    "streak": 1
+   },
+   "magnitudedev/magnitude": {
+    "best_rank": 7,
+    "days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
     "streak": 1
    },
    "makecindy/cindy": {
@@ -1543,10 +1578,10 @@
    },
    "thesysdev/openui": {
     "best_rank": 3,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
-    "streak": 3
+    "last_seen": "2026-12-08",
+    "streak": 4
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
@@ -1583,6 +1618,13 @@
     "last_seen": "2026-10-08",
     "streak": 1
    },
+   "tt-a1i/archify": {
+    "best_rank": 15,
+    "days": 1,
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "streak": 1
+   },
    "twentyhq/twenty": {
     "best_rank": 8,
     "days": 1,
@@ -1599,10 +1641,10 @@
    },
    "unslothai/unsloth": {
     "best_rank": 3,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-07",
-    "streak": 2
+    "last_seen": "2026-12-08",
+    "streak": 3
    },
    "vercel-labs/agent-browser": {
     "best_rank": 1,
