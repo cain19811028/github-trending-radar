@@ -31,17 +31,17 @@
    },
    "BitterSecurity/Decepticon": {
     "best_rank": 12,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "streak": 2
+    "last_seen": "2026-12-09",
+    "streak": 3
    },
    "ChromeDevTools/chrome-devtools-mcp": {
-    "best_rank": 4,
-    "days": 8,
+    "best_rank": 1,
+    "days": 9,
     "first_seen": "2026-11-14",
-    "last_seen": "2026-12-08",
-    "streak": 4
+    "last_seen": "2026-12-09",
+    "streak": 5
    },
    "Comfy-Org/ComfyUI": {
     "best_rank": 4,
@@ -325,10 +325,10 @@
    },
    "RinDig/icm-architect": {
     "best_rank": 1,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "streak": 2
+    "last_seen": "2026-12-09",
+    "streak": 3
    },
    "Robbyant/lingbot-map": {
     "best_rank": 10,
@@ -479,9 +479,9 @@
    },
    "andrewyng/openworker": {
     "best_rank": 3,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-09",
     "streak": 1
    },
    "android/skills": {
@@ -757,6 +757,13 @@
     "last_seen": "2026-10-07",
     "streak": 3
    },
+   "elastic/elasticsearch": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "elayadesign/ai-design-skills": {
     "best_rank": 1,
     "days": 3,
@@ -827,6 +834,13 @@
     "last_seen": "2026-10-11",
     "streak": 1
    },
+   "fluxcd/flux2": {
+    "best_rank": 6,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "garrytan/gbrain": {
     "best_rank": 6,
     "days": 1,
@@ -883,6 +897,13 @@
     "last_seen": "2026-10-28",
     "streak": 2
    },
+   "goharbor/harbor": {
+    "best_rank": 15,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "google-deepmind/mujoco": {
     "best_rank": 4,
     "days": 3,
@@ -918,6 +939,13 @@
     "last_seen": "2026-11-08",
     "streak": 3
    },
+   "grafana/loki": {
+    "best_rank": 19,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "harry0703/MoneyPrinterTurbo": {
     "best_rank": 9,
     "days": 1,
@@ -931,6 +959,13 @@
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-22",
     "streak": 3
+   },
+   "helm/helm": {
+    "best_rank": 2,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
    },
    "hmjz100/LinkSwift": {
     "best_rank": 11,
@@ -976,10 +1011,10 @@
    },
    "jackwener/OpenCLI": {
     "best_rank": 12,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "streak": 1
+    "last_seen": "2026-12-09",
+    "streak": 2
    },
    "jbiaojerry/ebook-treasure-chest": {
     "best_rank": 9,
@@ -990,10 +1025,10 @@
    },
    "jesdga95/basalt": {
     "best_rank": 5,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-08",
-    "streak": 2
+    "last_seen": "2026-12-09",
+    "streak": 3
    },
    "jingyaogong/minimind": {
     "best_rank": 4,
@@ -1102,10 +1137,10 @@
    },
    "magnitudedev/magnitude": {
     "best_rank": 7,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "streak": 1
+    "last_seen": "2026-12-09",
+    "streak": 2
    },
    "makecindy/cindy": {
     "best_rank": 1,
@@ -1270,9 +1305,9 @@
    },
    "nodejs/node": {
     "best_rank": 8,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-10-24",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-09",
     "streak": 1
    },
    "ntdevlabs/tiny11builder": {
@@ -1387,12 +1422,19 @@
     "last_seen": "2026-11-13",
     "streak": 1
    },
+   "prettier/prettier": {
+    "best_rank": 5,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "prometheus/prometheus": {
     "best_rank": 7,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-11-07",
-    "last_seen": "2026-11-08",
-    "streak": 2
+    "last_seen": "2026-12-09",
+    "streak": 1
    },
    "public-apis/public-apis": {
     "best_rank": 6,
@@ -1422,6 +1464,13 @@
     "last_seen": "2026-11-07",
     "streak": 1
    },
+   "rancher/rancher": {
+    "best_rank": 14,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "ranxianglei/billion-context": {
     "best_rank": 9,
     "days": 3,
@@ -1443,6 +1492,13 @@
     "last_seen": "2026-11-07",
     "streak": 1
    },
+   "rohitg00/ai-engineering-from-scratch": {
+    "best_rank": 7,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
+   },
    "rust-lang/rust": {
     "best_rank": 5,
     "days": 2,
@@ -1458,11 +1514,11 @@
     "streak": 1
    },
    "ruvnet/ruflo": {
-    "best_rank": 5,
-    "days": 6,
+    "best_rank": 4,
+    "days": 7,
     "first_seen": "2026-10-16",
-    "last_seen": "2026-10-21",
-    "streak": 6
+    "last_seen": "2026-12-09",
+    "streak": 1
    },
    "scenario-labs/skills": {
     "best_rank": 11,
@@ -1578,10 +1634,10 @@
    },
    "thesysdev/openui": {
     "best_rank": 3,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-08",
-    "streak": 4
+    "last_seen": "2026-12-09",
+    "streak": 5
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
@@ -1641,10 +1697,10 @@
    },
    "unslothai/unsloth": {
     "best_rank": 3,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-08",
-    "streak": 3
+    "last_seen": "2026-12-09",
+    "streak": 4
    },
    "vercel-labs/agent-browser": {
     "best_rank": 1,
@@ -1729,6 +1785,13 @@
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-08",
     "streak": 2
+   },
+   "zeux/meshoptimizer": {
+    "best_rank": 16,
+    "days": 1,
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "streak": 1
    },
    "zhouxiaoka/autoclip": {
     "best_rank": 16,
