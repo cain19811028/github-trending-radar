@@ -30,11 +30,11 @@
     "streak": 1
    },
    "BitterSecurity/Decepticon": {
-    "best_rank": 12,
-    "days": 3,
+    "best_rank": 2,
+    "days": 4,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-09",
-    "streak": 3
+    "last_seen": "2026-12-10",
+    "streak": 4
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 1,
@@ -309,6 +309,13 @@
     "last_seen": "2026-10-27",
     "streak": 1
    },
+   "PurpleDoubleD/locally-uncensored": {
+    "best_rank": 7,
+    "days": 1,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "streak": 1
+   },
    "QwenLM/qwen-code": {
     "best_rank": 6,
     "days": 2,
@@ -427,6 +434,13 @@
     "first_seen": "2026-11-20",
     "last_seen": "2026-12-04",
     "streak": 15
+   },
+   "XiaomingX/ai-money-maker-handbook": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "streak": 1
    },
    "ZhuLinsen/daily_stock_analysis": {
     "best_rank": 2,
@@ -759,10 +773,10 @@
    },
    "elastic/elasticsearch": {
     "best_rank": 9,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
-    "streak": 1
+    "last_seen": "2026-12-10",
+    "streak": 2
    },
    "elayadesign/ai-design-skills": {
     "best_rank": 1,
@@ -783,6 +797,13 @@
     "days": 1,
     "first_seen": "2026-11-07",
     "last_seen": "2026-11-07",
+    "streak": 1
+   },
+   "ethanplusai/sellbird": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
     "streak": 1
    },
    "expo/skills": {
@@ -967,6 +988,13 @@
     "last_seen": "2026-12-09",
     "streak": 1
    },
+   "hindsightai/hindsight": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "streak": 1
+   },
    "hmjz100/LinkSwift": {
     "best_rank": 11,
     "days": 2,
@@ -1072,6 +1100,13 @@
     "last_seen": "2026-11-03",
     "streak": 2
    },
+   "langbot-app/LangBot": {
+    "best_rank": 8,
+    "days": 1,
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "streak": 1
+   },
    "lightpanda-io/browser": {
     "best_rank": 2,
     "days": 3,
@@ -1136,11 +1171,11 @@
     "streak": 1
    },
    "magnitudedev/magnitude": {
-    "best_rank": 7,
-    "days": 2,
+    "best_rank": 1,
+    "days": 3,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-09",
-    "streak": 2
+    "last_seen": "2026-12-10",
+    "streak": 3
    },
    "makecindy/cindy": {
     "best_rank": 1,
@@ -1235,10 +1270,10 @@
    },
    "mksglu/context-mode": {
     "best_rank": 3,
-    "days": 6,
+    "days": 7,
     "first_seen": "2026-10-11",
-    "last_seen": "2026-10-17",
-    "streak": 5
+    "last_seen": "2026-12-10",
+    "streak": 1
    },
    "mlabonne/llm-course": {
     "best_rank": 11,
@@ -1465,11 +1500,11 @@
     "streak": 1
    },
    "rancher/rancher": {
-    "best_rank": 14,
-    "days": 1,
+    "best_rank": 10,
+    "days": 2,
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-09",
-    "streak": 1
+    "last_seen": "2026-12-10",
+    "streak": 2
    },
    "ranxianglei/billion-context": {
     "best_rank": 9,
@@ -1515,10 +1550,10 @@
    },
    "ruvnet/ruflo": {
     "best_rank": 4,
-    "days": 7,
+    "days": 8,
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-09",
-    "streak": 1
+    "last_seen": "2026-12-10",
+    "streak": 2
    },
    "scenario-labs/skills": {
     "best_rank": 11,
@@ -1697,10 +1732,10 @@
    },
    "unslothai/unsloth": {
     "best_rank": 3,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-12-06",
-    "last_seen": "2026-12-09",
-    "streak": 4
+    "last_seen": "2026-12-10",
+    "streak": 5
    },
    "vercel-labs/agent-browser": {
     "best_rank": 1,
