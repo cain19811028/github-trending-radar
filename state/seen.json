@@ -232,6 +232,13 @@
     "last_seen": "2026-11-05",
     "streak": 1
    },
+   "MiniMax-AI/minimax-code": {
+    "best_rank": 10,
+    "days": 1,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "streak": 1
+   },
    "NVIDIA/OpenShell": {
     "best_rank": 2,
     "days": 2,
@@ -274,6 +281,13 @@
     "last_seen": "2026-12-08",
     "streak": 3
    },
+   "NousResearch/hermes-agent": {
+    "best_rank": 5,
+    "days": 1,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "streak": 1
+   },
    "Nutlope/hallmark": {
     "best_rank": 1,
     "days": 5,
@@ -311,10 +325,10 @@
    },
    "PurpleDoubleD/locally-uncensored": {
     "best_rank": 7,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "streak": 1
+    "last_seen": "2026-12-11",
+    "streak": 2
    },
    "QwenLM/qwen-code": {
     "best_rank": 6,
@@ -436,11 +450,11 @@
     "streak": 15
    },
    "XiaomingX/ai-money-maker-handbook": {
-    "best_rank": 11,
-    "days": 1,
+    "best_rank": 7,
+    "days": 2,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "streak": 1
+    "last_seen": "2026-12-11",
+    "streak": 2
    },
    "ZhuLinsen/daily_stock_analysis": {
     "best_rank": 2,
@@ -773,10 +787,10 @@
    },
    "elastic/elasticsearch": {
     "best_rank": 9,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-09",
-    "last_seen": "2026-12-10",
-    "streak": 2
+    "last_seen": "2026-12-11",
+    "streak": 3
    },
    "elayadesign/ai-design-skills": {
     "best_rank": 1,
@@ -860,6 +874,13 @@
     "days": 1,
     "first_seen": "2026-12-09",
     "last_seen": "2026-12-09",
+    "streak": 1
+   },
+   "forcedotcom/sf-skills": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
     "streak": 1
    },
    "garrytan/gbrain": {
@@ -990,10 +1011,10 @@
    },
    "hindsightai/hindsight": {
     "best_rank": 4,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "streak": 1
+    "last_seen": "2026-12-11",
+    "streak": 2
    },
    "hmjz100/LinkSwift": {
     "best_rank": 11,
@@ -1093,6 +1114,13 @@
     "last_seen": "2026-11-03",
     "streak": 1
    },
+   "koala73/worldmonitor": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "streak": 1
+   },
    "kornia/kornia": {
     "best_rank": 9,
     "days": 2,
@@ -1101,11 +1129,11 @@
     "streak": 2
    },
    "langbot-app/LangBot": {
-    "best_rank": 8,
-    "days": 1,
+    "best_rank": 1,
+    "days": 2,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-10",
-    "streak": 1
+    "last_seen": "2026-12-11",
+    "streak": 2
    },
    "lightpanda-io/browser": {
     "best_rank": 2,
@@ -1172,10 +1200,10 @@
    },
    "magnitudedev/magnitude": {
     "best_rank": 1,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-08",
-    "last_seen": "2026-12-10",
-    "streak": 3
+    "last_seen": "2026-12-11",
+    "streak": 4
    },
    "makecindy/cindy": {
     "best_rank": 1,
@@ -1270,10 +1298,10 @@
    },
    "mksglu/context-mode": {
     "best_rank": 3,
-    "days": 7,
+    "days": 8,
     "first_seen": "2026-10-11",
-    "last_seen": "2026-12-10",
-    "streak": 1
+    "last_seen": "2026-12-11",
+    "streak": 2
    },
    "mlabonne/llm-course": {
     "best_rank": 11,
@@ -1813,6 +1841,13 @@
     "first_seen": "2026-10-14",
     "last_seen": "2026-10-15",
     "streak": 2
+   },
+   "zed-industries/gpui": {
+    "best_rank": 8,
+    "days": 1,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "streak": 1
    },
    "zed-industries/zed": {
     "best_rank": 1,
