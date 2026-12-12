@@ -80,10 +80,10 @@
    },
    "DietrichGebert/ponytail": {
     "best_rank": 3,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-10-23",
-    "streak": 3
+    "last_seen": "2026-12-12",
+    "streak": 1
    },
    "Donchitos/Claude-Code-Game-Studios": {
     "best_rank": 3,
@@ -190,6 +190,13 @@
     "last_seen": "2026-10-18",
     "streak": 4
    },
+   "KKKKhazix/khazix-skills": {
+    "best_rank": 5,
+    "days": 1,
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "streak": 1
+   },
    "Kruk2/jasna": {
     "best_rank": 9,
     "days": 2,
@@ -225,6 +232,13 @@
     "last_seen": "2026-10-23",
     "streak": 1
    },
+   "MervinPraison/PraisonAI": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "streak": 1
+   },
    "MichaelCade/90DaysOfDevOps": {
     "best_rank": 13,
     "days": 1,
@@ -233,11 +247,11 @@
     "streak": 1
    },
    "MiniMax-AI/minimax-code": {
-    "best_rank": 10,
-    "days": 1,
+    "best_rank": 8,
+    "days": 2,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "streak": 1
+    "last_seen": "2026-12-12",
+    "streak": 2
    },
    "NVIDIA/OpenShell": {
     "best_rank": 2,
@@ -321,6 +335,13 @@
     "days": 3,
     "first_seen": "2026-10-05",
     "last_seen": "2026-10-27",
+    "streak": 1
+   },
+   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
+    "best_rank": 12,
+    "days": 1,
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
     "streak": 1
    },
    "PurpleDoubleD/locally-uncensored": {
@@ -451,10 +472,10 @@
    },
    "XiaomingX/ai-money-maker-handbook": {
     "best_rank": 7,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "streak": 2
+    "last_seen": "2026-12-12",
+    "streak": 3
    },
    "ZhuLinsen/daily_stock_analysis": {
     "best_rank": 2,
@@ -724,10 +745,10 @@
    },
    "cloudflare/security-audit-skill": {
     "best_rank": 1,
-    "days": 9,
+    "days": 10,
     "first_seen": "2026-10-08",
-    "last_seen": "2026-11-08",
-    "streak": 2
+    "last_seen": "2026-12-12",
+    "streak": 1
    },
    "coollabsio/coolify": {
     "best_rank": 9,
@@ -878,10 +899,10 @@
    },
    "forcedotcom/sf-skills": {
     "best_rank": 4,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "streak": 1
+    "last_seen": "2026-12-12",
+    "streak": 2
    },
    "garrytan/gbrain": {
     "best_rank": 6,
@@ -1011,10 +1032,10 @@
    },
    "hindsightai/hindsight": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "streak": 2
+    "last_seen": "2026-12-12",
+    "streak": 3
    },
    "hmjz100/LinkSwift": {
     "best_rank": 11,
@@ -1115,11 +1136,11 @@
     "streak": 1
    },
    "koala73/worldmonitor": {
-    "best_rank": 9,
-    "days": 1,
+    "best_rank": 4,
+    "days": 2,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "streak": 1
+    "last_seen": "2026-12-12",
+    "streak": 2
    },
    "kornia/kornia": {
     "best_rank": 9,
@@ -1130,10 +1151,10 @@
    },
    "langbot-app/LangBot": {
     "best_rank": 1,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-11",
-    "streak": 2
+    "last_seen": "2026-12-12",
+    "streak": 3
    },
    "lightpanda-io/browser": {
     "best_rank": 2,
@@ -1297,11 +1318,11 @@
     "streak": 15
    },
    "mksglu/context-mode": {
-    "best_rank": 3,
-    "days": 8,
+    "best_rank": 1,
+    "days": 9,
     "first_seen": "2026-10-11",
-    "last_seen": "2026-12-11",
-    "streak": 2
+    "last_seen": "2026-12-12",
+    "streak": 3
    },
    "mlabonne/llm-course": {
     "best_rank": 11,
@@ -1814,6 +1835,13 @@
     "last_seen": "2026-11-15",
     "streak": 5
    },
+   "weave-os/router": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "streak": 1
+   },
    "withmarbleapp/os-taxonomy": {
     "best_rank": 8,
     "days": 1,
@@ -1837,17 +1865,17 @@
    },
    "xtool-org/xtool": {
     "best_rank": 9,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-10-14",
-    "last_seen": "2026-10-15",
-    "streak": 2
+    "last_seen": "2026-12-12",
+    "streak": 1
    },
    "zed-industries/gpui": {
     "best_rank": 8,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
-    "streak": 1
+    "last_seen": "2026-12-12",
+    "streak": 2
    },
    "zed-industries/zed": {
     "best_rank": 1,

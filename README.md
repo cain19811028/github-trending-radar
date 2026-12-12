@@ -1,52 +1,56 @@
-# 🔭 GitHub Trending Radar — 2026-12-11
+# 🔭 GitHub Trending Radar — 2026-12-12
 
-12 trending · 10 AI-related · 5 new today
+15 trending · 12 AI-related · 4 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 4 | 🤖 [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +6 / 1,339 | Salesforce's curated collection of agent skills for building applications. Optimized for … |
-| 5 | 🤖 [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +384 / 270,205 | The agent that grows with you |
-| 8 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +948 / 4,508 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
-| 9 | 🤖 [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +239 / 92,263 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geop… |
-| 10 | 🤖 [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | +201 / 2,981 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| 5 | 🤖 [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | +178 / 23,449 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-a… |
+| 9 | 🤖 [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Python | +24 / 10,040 | Private AI agents for highly regulated teams, and for anyone who wants AI on their own co… |
+| 11 | 🤖 [weave-os/router](https://github.com/weave-os/router) | Go | +33 / 6,014 | Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut co… |
+| 12 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +17 / 2,093 |  |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +948 / 4,508 | +21% in a day | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | TypeScript | +1,102 / 7,355 | +15% in a day | The all-in-one local AI studio for your desktop: chat, image and video generation and a c… |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | +1,184 / 10,949 | +11% in a day | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustle… |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | +1,741 / 16,429 | +11% in a day | Open source inference engine that spreads models across your GPU, RAM, and SSD so they ru… |
+| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +1,080 / 5,387 | +20% in a day | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
+| [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +213 / 1,506 | +14% in a day | Salesforce's curated collection of agent skills for building applications. Optimized for … |
+| [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | +413 / 3,322 | +12% in a day | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | +1,312 / 12,100 | +11% in a day | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustle… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +832 / 21,720 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Di… |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | +1,741 / 16,429 | Open source inference engine that spreads models across your GPU, RAM, and SSD so they ru… |
-| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +438 / 35,843 | Free, local plugin that keeps tool output out of your coding agent's context window. Sand… |
-| 4 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +6 / 1,339 | Salesforce's curated collection of agent skills for building applications. Optimized for … |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +384 / 270,205 | The agent that grows with you |
-| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | +2,235 / 69,639 | Hindsight: Agent Memory That Learns |
-| 7 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | +1,184 / 10,949 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustle… |
-| 9 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +239 / 92,263 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geop… |
-| 10 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | +201 / 2,981 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
-| 12 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | TypeScript | +1,102 / 7,355 | The all-in-one local AI studio for your desktop: chat, image and video generation and a c… |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +468 / 36,772 | Free, local plugin that keeps tool output out of your coding agent's context window. Sand… |
+| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +462 / 85,182 | A coding-agent skill for multi-phase security audits with independently verified, machine… |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +1,556 / 23,016 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Di… |
+| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +675 / 92,915 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geop… |
+| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | Python | +178 / 23,449 | 数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-a… |
+| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | +1,279 / 70,794 | Hindsight: Agent Memory That Learns |
+| 7 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Python | +213 / 1,506 | Salesforce's curated collection of agent skills for building applications. Optimized for … |
+| 8 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | TypeScript | +413 / 3,322 | MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints |
+| 9 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Python | +24 / 10,040 | Private AI agents for highly regulated teams, and for anyone who wants AI on their own co… |
+| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +643 / 209,376 | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
+| 11 | [weave-os/router](https://github.com/weave-os/router) | Go | +33 / 6,014 | Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut co… |
+| 13 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | +1,312 / 12,100 | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustle… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 8 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +948 / 4,508 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
-| 11 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Java | +238 / 79,424 | Free and Open Source, Distributed, RESTful Search Engine |
+| 12 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +17 / 2,093 |  |
+| 14 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +1,080 / 5,387 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
+| 15 | [xtool-org/xtool](https://github.com/xtool-org/xtool) | Swift | +530 / 17,461 | Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Window… |
 
 ## 📌 On a Streak
 
-- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — 4 days in a row (4 days total, best rank #1)
-- [elastic/elasticsearch](https://github.com/elastic/elasticsearch) — 3 days in a row (3 days total, best rank #9)
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 3 days in a row (9 days total, best rank #1)
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — 3 days in a row (3 days total, best rank #1)
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — 3 days in a row (3 days total, best rank #4)
+- [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) — 3 days in a row (3 days total, best rank #7)
 
 ---
 
