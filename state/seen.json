@@ -22,6 +22,13 @@
     "last_seen": "2026-12-07",
     "streak": 2
    },
+   "BaaRai/ARTEX": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "streak": 1
+   },
    "BerriAI/litellm": {
     "best_rank": 7,
     "days": 1,
@@ -59,9 +66,9 @@
    },
    "CopilotKit/OpenBot": {
     "best_rank": 4,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-10-30",
-    "last_seen": "2026-11-13",
+    "last_seen": "2026-12-13",
     "streak": 1
    },
    "D4Vinci/Scrapling": {
@@ -80,10 +87,10 @@
    },
    "DietrichGebert/ponytail": {
     "best_rank": 3,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-12",
-    "streak": 1
+    "last_seen": "2026-12-13",
+    "streak": 2
    },
    "Donchitos/Claude-Code-Game-Studios": {
     "best_rank": 3,
@@ -297,9 +304,9 @@
    },
    "NousResearch/hermes-agent": {
     "best_rank": 5,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-11",
+    "last_seen": "2026-12-13",
     "streak": 1
    },
    "Nutlope/hallmark": {
@@ -338,11 +345,11 @@
     "streak": 1
    },
    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-    "best_rank": 12,
-    "days": 1,
+    "best_rank": 5,
+    "days": 2,
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "streak": 1
+    "last_seen": "2026-12-13",
+    "streak": 2
    },
    "PurpleDoubleD/locally-uncensored": {
     "best_rank": 7,
@@ -745,10 +752,10 @@
    },
    "cloudflare/security-audit-skill": {
     "best_rank": 1,
-    "days": 10,
+    "days": 11,
     "first_seen": "2026-10-08",
-    "last_seen": "2026-12-12",
-    "streak": 1
+    "last_seen": "2026-12-13",
+    "streak": 2
    },
    "coollabsio/coolify": {
     "best_rank": 9,
@@ -1137,10 +1144,10 @@
    },
    "koala73/worldmonitor": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-12",
-    "streak": 2
+    "last_seen": "2026-12-13",
+    "streak": 3
    },
    "kornia/kornia": {
     "best_rank": 9,
@@ -1151,10 +1158,10 @@
    },
    "langbot-app/LangBot": {
     "best_rank": 1,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-10",
-    "last_seen": "2026-12-12",
-    "streak": 3
+    "last_seen": "2026-12-13",
+    "streak": 4
    },
    "lightpanda-io/browser": {
     "best_rank": 2,
@@ -1319,10 +1326,10 @@
    },
    "mksglu/context-mode": {
     "best_rank": 1,
-    "days": 9,
+    "days": 10,
     "first_seen": "2026-10-11",
-    "last_seen": "2026-12-12",
-    "streak": 3
+    "last_seen": "2026-12-13",
+    "streak": 4
    },
    "mlabonne/llm-course": {
     "best_rank": 11,
@@ -1772,6 +1779,13 @@
     "last_seen": "2026-10-22",
     "streak": 1
    },
+   "twobirdsfly/Hentai-Park": {
+    "best_rank": 12,
+    "days": 1,
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "streak": 1
+   },
    "twostraws/SwiftUI-Agent-Skill": {
     "best_rank": 11,
     "days": 1,
@@ -1837,10 +1851,10 @@
    },
    "weave-os/router": {
     "best_rank": 11,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-12",
-    "last_seen": "2026-12-12",
-    "streak": 1
+    "last_seen": "2026-12-13",
+    "streak": 2
    },
    "withmarbleapp/os-taxonomy": {
     "best_rank": 8,
@@ -1871,11 +1885,11 @@
     "streak": 1
    },
    "zed-industries/gpui": {
-    "best_rank": 8,
-    "days": 2,
+    "best_rank": 2,
+    "days": 3,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-12",
-    "streak": 2
+    "last_seen": "2026-12-13",
+    "streak": 3
    },
    "zed-industries/zed": {
     "best_rank": 1,
