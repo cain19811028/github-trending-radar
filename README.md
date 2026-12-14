@@ -1,49 +1,50 @@
-# 🔭 GitHub Trending Radar — 2026-12-13
+# 🔭 GitHub Trending Radar — 2026-12-14
 
-12 trending · 9 AI-related · 2 new today
+12 trending · 9 AI-related · 4 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 4 | 🤖 [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1,090 / 39,185 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-ba… |
-| 12 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1,618 / 9,791 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
+| 6 | 🤖 [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +83 / 53,381 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, i… |
+| 7 | 🤖 [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | +202 / 40,172 | Hundreds of models & providers. One command to find what runs on your hardware. |
+| 11 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | Python | +67 / 10,841 | An OSINT tool to search for accounts by username and email in social networks. |
+| 12 | 🤖 [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | +134 / 4,174 | Open-source, self-hosted customer support desk in a single binary. A lightweight alternat… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1,618 / 9,791 | +17% in a day | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
-| [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +649 / 5,998 | +11% in a day | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
+| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1,646 / 11,582 | +14% in a day | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1,274 / 37,890 | Free, local plugin that keeps tool output out of your coding agent's context window. Sand… |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | +927 / 23,894 | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Di… |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Go | +1,090 / 39,185 | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-ba… |
-| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +1,416 / 86,289 | A coding-agent skill for multi-phase security audits with independently verified, machine… |
-| 7 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +607 / 93,514 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geop… |
-| 8 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | TypeScript | +229 / 15,525 | The open, self-hostable alternative to closed AI bots. Production-ready, fully customizab… |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +342 / 271,122 | The agent that grows with you |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1,109 / 210,586 | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
-| 11 | [weave-os/router](https://github.com/weave-os/router) | Go | +293 / 6,293 | Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut co… |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +1,059 / 39,028 | Free, local plugin that keeps tool output out of your coding agent's context window. Sand… |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | +1,316 / 211,913 | Makes your AI agent think like the laziest senior dev in the room. The best code is the c… |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | +820 / 87,013 | A coding-agent skill for multi-phase security audits with independently verified, machine… |
+| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | +604 / 94,138 | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geop… |
+| 6 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +83 / 53,381 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, i… |
+| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | +202 / 40,172 | Hundreds of models & providers. One command to find what runs on your hardware. |
+| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +576 / 271,649 | The agent that grows with you |
+| 10 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Python | +31 / 10,277 | Private AI agents for highly regulated teams, and for anyone who wants AI on their own co… |
+| 12 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | +134 / 4,174 | Open-source, self-hosted customer support desk in a single binary. A lightweight alternat… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | Rust | +649 / 5,998 | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained… |
-| 5 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | Lua | +108 / 2,194 |  |
-| 12 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1,618 / 9,791 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
+| 4 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +1,646 / 11,582 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
+| 9 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | +67 / 49,055 | Kronos: A Foundation Model for the Language of Financial Markets |
+| 11 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | Python | +67 / 10,841 | An OSINT tool to search for accounts by username and email in social networks. |
 
 ## 📌 On a Streak
 
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 4 days in a row (10 days total, best rank #1)
-- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — 4 days in a row (4 days total, best rank #1)
-- [zed-industries/gpui](https://github.com/zed-industries/gpui) — 3 days in a row (3 days total, best rank #2)
-- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 3 days in a row (3 days total, best rank #4)
+- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 5 days in a row (11 days total, best rank #1)
+- [koala73/worldmonitor](https://github.com/koala73/worldmonitor) — 4 days in a row (4 days total, best rank #4)
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — 3 days in a row (7 days total, best rank #2)
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — 3 days in a row (12 days total, best rank #1)
 
 ---
 
