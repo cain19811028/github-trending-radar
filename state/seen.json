@@ -10,16 +10,16 @@
    },
    "AlexsJones/llmfit": {
     "best_rank": 7,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "streak": 1
+    "last_seen": "2026-12-15",
+    "streak": 2
    },
    "Alishahryar1/free-claude-code": {
-    "best_rank": 9,
-    "days": 3,
+    "best_rank": 6,
+    "days": 4,
     "first_seen": "2026-10-13",
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-15",
     "streak": 1
    },
    "ArnasDon/wacrm": {
@@ -134,6 +134,13 @@
     "last_seen": "2026-11-03",
     "streak": 2
    },
+   "Genymobile/scrcpy": {
+    "best_rank": 13,
+    "days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "streak": 1
+   },
    "GoogleChrome/modern-web-guidance-src": {
     "best_rank": 1,
     "days": 5,
@@ -213,10 +220,10 @@
    },
    "KeygraphHQ/shannon": {
     "best_rank": 6,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "streak": 1
+    "last_seen": "2026-12-15",
+    "streak": 2
    },
    "Kruk2/jasna": {
     "best_rank": 9,
@@ -318,10 +325,10 @@
    },
    "NousResearch/hermes-agent": {
     "best_rank": 5,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-14",
-    "streak": 2
+    "last_seen": "2026-12-15",
+    "streak": 3
    },
    "Nutlope/hallmark": {
     "best_rank": 1,
@@ -506,11 +513,11 @@
     "streak": 1
    },
    "abhinavxd/libredesk": {
-    "best_rank": 12,
-    "days": 1,
+    "best_rank": 3,
+    "days": 2,
     "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "streak": 1
+    "last_seen": "2026-12-15",
+    "streak": 2
    },
    "addyosmani/agent-skills": {
     "best_rank": 3,
@@ -1065,6 +1072,13 @@
     "last_seen": "2026-12-09",
     "streak": 1
    },
+   "heygen-com/hyperframes": {
+    "best_rank": 1,
+    "days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "streak": 1
+   },
    "hindsightai/hindsight": {
     "best_rank": 4,
     "days": 3,
@@ -1085,6 +1099,13 @@
     "first_seen": "2026-11-10",
     "last_seen": "2026-11-12",
     "streak": 3
+   },
+   "horizon-rust/horizon": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "streak": 1
    },
    "huggingface/transformers": {
     "best_rank": 11,
@@ -1354,10 +1375,10 @@
    },
    "mksglu/context-mode": {
     "best_rank": 1,
-    "days": 11,
+    "days": 12,
     "first_seen": "2026-10-11",
-    "last_seen": "2026-12-14",
-    "streak": 5
+    "last_seen": "2026-12-15",
+    "streak": 6
    },
    "mlabonne/llm-course": {
     "best_rank": 11,
@@ -1471,6 +1492,20 @@
     "last_seen": "2026-11-14",
     "streak": 3
    },
+   "openai/openai-cookbook": {
+    "best_rank": 12,
+    "days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "streak": 1
+   },
+   "openai/skills": {
+    "best_rank": 5,
+    "days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "streak": 1
+   },
    "openssl/openssl": {
     "best_rank": 14,
     "days": 1,
@@ -1575,6 +1610,13 @@
     "first_seen": "2026-10-11",
     "last_seen": "2026-10-12",
     "streak": 2
+   },
+   "qbittorrent/qBittorrent": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-15",
+    "last_seen": "2026-12-15",
+    "streak": 1
    },
    "rails/rails": {
     "best_rank": 3,
@@ -1809,10 +1851,10 @@
    },
    "twobirdsfly/Hentai-Park": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-13",
-    "last_seen": "2026-12-14",
-    "streak": 2
+    "last_seen": "2026-12-15",
+    "streak": 3
    },
    "twostraws/SwiftUI-Agent-Skill": {
     "best_rank": 11,
