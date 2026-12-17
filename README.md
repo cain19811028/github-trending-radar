@@ -1,48 +1,52 @@
-# 🔭 GitHub Trending Radar — 2026-12-16
+# 🔭 GitHub Trending Radar — 2026-12-17
 
-11 trending · 7 AI-related · 2 new today
+12 trending · 8 AI-related · 6 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +621 / 1,847 | A fast, native Microsoft Teams chat client. |
-| 11 | 🤖 [openai/plugins](https://github.com/openai/plugins) | JavaScript | +106 / 9,177 | OpenAI Plugins |
+| 4 | 🤖 [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 / 71,256 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 7 | 🤖 [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 / 1,883 | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a … |
+| 9 | 🤖 [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +173 / 10,883 |  |
+| 10 | 🤖 [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +6 / 3,357 | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +48 / 40,477 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
+| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +33 / 40,666 | ⚡️ Express inspired web framework written in Go |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +621 / 1,847 | +34% in a day | A fast, native Microsoft Teams chat client. |
-| [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2,654 / 17,270 | +15% in a day | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,685 / 15,978 | +11% in a day | Autonomous Hacking Agent for Red Team |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 / 2,597 | +32% in a day | A fast, native Microsoft Teams chat client. |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 / 1,883 | +28% in a day | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a … |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,614 / 17,896 | +15% in a day | Autonomous Hacking Agent for Red Team |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,685 / 15,978 | Autonomous Hacking Agent for Red Team |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +3,193 / 106,673 | Open-source AI video editor: edit your own footage, or create and remake any video with C… |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | +672 / 273,003 | The agent that grows with you |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +588 / 338,497 | An agentic skills framework & software development methodology that works. |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | +968 / 41,156 | Free, local plugin that keeps tool output out of your coding agent's context window. Sand… |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +953 / 348,252 | Skills for Real Engineers. Straight from my .agents directory. |
-| 11 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +106 / 9,177 | OpenAI Plugins |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +620 / 10,068 | OpenAI Plugins |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2,118 / 108,528 | Open-source AI video editor: edit your own footage, or create and remake any video with C… |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 / 71,256 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,313 / 349,556 | Skills for Real Engineers. Straight from my .agents directory. |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,614 / 17,896 | Autonomous Hacking Agent for Red Team |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 / 1,883 | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a … |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +173 / 10,883 |  |
+| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +6 / 3,357 | Community maintained hardware plugin for vLLM on Huawei Ascend |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,216 / 13,952 | Minecraft 26.3 rewritten in Rust. |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | TypeScript | +2,654 / 17,270 | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult conte… |
-| 8 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | Python | +76 / 49,445 | Kronos: A Foundation Model for the Language of Financial Markets |
-| 10 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +621 / 1,847 | A fast, native Microsoft Teams chat client. |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 / 2,597 | A fast, native Microsoft Teams chat client. |
+| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,040 / 14,805 | Minecraft 26.3 rewritten in Rust. |
+| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +48 / 40,477 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
+| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +33 / 40,666 | ⚡️ Express inspired web framework written in Go |
 
 ## 📌 On a Streak
 
-- [mksglu/context-mode](https://github.com/mksglu/context-mode) — 7 days in a row (13 days total, best rank #1)
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — 4 days in a row (5 days total, best rank #3)
-- [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) — 4 days in a row (4 days total, best rank #4)
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 3 days in a row (3 days total, best rank #1)
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — 3 days in a row (3 days total, best rank #4)
 
 ---
 
