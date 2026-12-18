@@ -1,52 +1,49 @@
-# 🔭 GitHub Trending Radar — 2026-12-17
+# 🔭 GitHub Trending Radar — 2026-12-18
 
-12 trending · 8 AI-related · 6 new today
+11 trending · 7 AI-related · 2 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 4 | 🤖 [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 / 71,256 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 7 | 🤖 [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 / 1,883 | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a … |
-| 9 | 🤖 [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +173 / 10,883 |  |
-| 10 | 🤖 [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +6 / 3,357 | Community maintained hardware plugin for vLLM on Huawei Ascend |
-| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +48 / 40,477 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
-| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +33 / 40,666 | ⚡️ Express inspired web framework written in Go |
+| 4 | 🤖 [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 / 5,937 | Skills for the Gemini API, SDK and model/agent interactions |
+| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +218 / 65,303 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistan… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 / 2,597 | +32% in a day | A fast, native Microsoft Teams chat client. |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 / 1,883 | +28% in a day | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a … |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,614 / 17,896 | +15% in a day | Autonomous Hacking Agent for Red Team |
+| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 / 3,051 | +22% in a day | A fast, native Microsoft Teams chat client. |
+| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +386 / 2,150 | +18% in a day | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging,… |
+| [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,248 / 11,216 | +11% in a day | OpenAI Plugins |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +620 / 10,068 | OpenAI Plugins |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | +2,118 / 108,528 | Open-source AI video editor: edit your own footage, or create and remake any video with C… |
-| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +753 / 71,256 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,313 / 349,556 | Skills for Real Engineers. Straight from my .agents directory. |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +2,614 / 17,896 | Autonomous Hacking Agent for Red Team |
-| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +523 / 1,883 | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a … |
-| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Python | +173 / 10,883 |  |
-| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +6 / 3,357 | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,248 / 11,216 | OpenAI Plugins |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,347 / 350,822 | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1,265 / 72,484 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 / 5,937 | Skills for the Gemini API, SDK and model/agent interactions |
+| 9 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +386 / 2,150 | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging,… |
+| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,419 / 19,155 | Autonomous Hacking Agent for Red Team |
+| 11 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +571 / 339,774 | An agentic skills framework & software development methodology that works. |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +825 / 2,597 | A fast, native Microsoft Teams chat client. |
-| 8 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Rust | +1,040 / 14,805 | Minecraft 26.3 rewritten in Rust. |
-| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +48 / 40,477 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
-| 12 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +33 / 40,666 | ⚡️ Express inspired web framework written in Go |
+| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 / 3,051 | A fast, native Microsoft Teams chat client. |
+| 6 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +385 / 40,963 | ⚡️ Express inspired web framework written in Go |
+| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +218 / 65,303 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistan… |
+| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +369 / 40,801 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
 
 ## 📌 On a Streak
 
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — 3 days in a row (3 days total, best rank #1)
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) — 3 days in a row (3 days total, best rank #4)
+- [openai/plugins](https://github.com/openai/plugins) — 3 days in a row (3 days total, best rank #1)
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 3 days in a row (19 days total, best rank #1)
+- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — 3 days in a row (3 days total, best rank #2)
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 3 days in a row (7 days total, best rank #1)
 
 ---
 

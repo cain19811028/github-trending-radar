@@ -45,10 +45,10 @@
    },
    "BitterSecurity/Decepticon": {
     "best_rank": 1,
-    "days": 6,
+    "days": 7,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-17",
-    "streak": 2
+    "last_seen": "2026-12-18",
+    "streak": 3
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 1,
@@ -507,10 +507,10 @@
    },
    "Zaneris/passenger": {
     "best_rank": 7,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "streak": 1
+    "last_seen": "2026-12-18",
+    "streak": 2
    },
    "ZhuLinsen/daily_stock_analysis": {
     "best_rank": 2,
@@ -660,11 +660,11 @@
     "streak": 1
    },
    "aquasecurity/trivy": {
-    "best_rank": 11,
-    "days": 1,
+    "best_rank": 8,
+    "days": 2,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "streak": 1
+    "last_seen": "2026-12-18",
+    "streak": 2
    },
    "ashhart/TensorFold": {
     "best_rank": 7,
@@ -806,6 +806,13 @@
     "last_seen": "2026-12-14",
     "streak": 3
    },
+   "commaai/openpilot": {
+    "best_rank": 7,
+    "days": 1,
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "streak": 1
+   },
    "coollabsio/coolify": {
     "best_rank": 9,
     "days": 1,
@@ -829,10 +836,10 @@
    },
    "danieldaeschle/rusty-teams": {
     "best_rank": 2,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-17",
-    "streak": 2
+    "last_seen": "2026-12-18",
+    "streak": 3
    },
    "debpalash/VoiceStudio": {
     "best_rank": 2,
@@ -1024,11 +1031,11 @@
     "streak": 2
    },
    "gofiber/fiber": {
-    "best_rank": 12,
-    "days": 1,
+    "best_rank": 6,
+    "days": 2,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "streak": 1
+    "last_seen": "2026-12-18",
+    "streak": 2
    },
    "goharbor/harbor": {
     "best_rank": 15,
@@ -1049,6 +1056,13 @@
     "days": 1,
     "first_seen": "2026-10-25",
     "last_seen": "2026-10-25",
+    "streak": 1
+   },
+   "google-gemini/gemini-skills": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
     "streak": 1
    },
    "google-labs-code/stitch-skills": {
@@ -1340,10 +1354,10 @@
    },
    "mattpocock/skills": {
     "best_rank": 1,
-    "days": 18,
+    "days": 19,
     "first_seen": "2026-10-07",
-    "last_seen": "2026-12-17",
-    "streak": 2
+    "last_seen": "2026-12-18",
+    "streak": 3
    },
    "max-sixty/worktrunk": {
     "best_rank": 2,
@@ -1508,9 +1522,9 @@
    },
    "obra/superpowers": {
     "best_rank": 2,
-    "days": 25,
+    "days": 26,
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-18",
     "streak": 1
    },
    "open-webui/open-webui": {
@@ -1536,10 +1550,10 @@
    },
    "openai/plugins": {
     "best_rank": 1,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-17",
-    "streak": 2
+    "last_seen": "2026-12-18",
+    "streak": 3
    },
    "openai/skills": {
     "best_rank": 5,
@@ -1738,11 +1752,11 @@
     "streak": 1
    },
    "shanraisshan/claude-code-best-practice": {
-    "best_rank": 4,
-    "days": 1,
+    "best_rank": 3,
+    "days": 2,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
-    "streak": 1
+    "last_seen": "2026-12-18",
+    "streak": 2
    },
    "sherlock-project/sherlock": {
     "best_rank": 1,
