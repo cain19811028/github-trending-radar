@@ -1,49 +1,52 @@
-# 🔭 GitHub Trending Radar — 2026-12-18
+# 🔭 GitHub Trending Radar — 2026-12-19
 
-11 trending · 7 AI-related · 2 new today
+13 trending · 10 AI-related · 4 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 4 | 🤖 [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 / 5,937 | Skills for the Gemini API, SDK and model/agent interactions |
-| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +218 / 65,303 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistan… |
+| 2 | 🤖 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 / 3,991 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 9 | 🤖 [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Java | +68 / 4,005 | Open, Multi-modal Catalog for Data & AI |
+| 10 | 🤖 [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +24 / 10,550 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
+| 13 | 🤖 [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | +38 / 3,810 | PhysicsNeMo is an open-source framework for researching, implementing, training, and depl… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 / 3,051 | +22% in a day | A fast, native Microsoft Teams chat client. |
-| [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +386 / 2,150 | +18% in a day | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging,… |
-| [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,248 / 11,216 | +11% in a day | OpenAI Plugins |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 / 3,991 | +17% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +718 / 6,566 | +11% in a day | Skills for the Gemini API, SDK and model/agent interactions |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,248 / 11,216 | OpenAI Plugins |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,347 / 350,822 | Skills for Real Engineers. Straight from my .agents directory. |
-| 3 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1,265 / 72,484 | from vibe coding to agentic engineering - practice makes claude perfect |
-| 4 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +265 / 5,937 | Skills for the Gemini API, SDK and model/agent interactions |
-| 9 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | C# | +386 / 2,150 | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging,… |
-| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,419 / 19,155 | Autonomous Hacking Agent for Red Team |
-| 11 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +571 / 339,774 | An agentic skills framework & software development methodology that works. |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,243 / 352,022 | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +677 / 3,991 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 3 | [openai/plugins](https://github.com/openai/plugins) | JavaScript | +1,136 / 11,991 | OpenAI Plugins |
+| 5 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +718 / 6,566 | Skills for the Gemini API, SDK and model/agent interactions |
+| 7 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | +1,184 / 73,548 | from vibe coding to agentic engineering - practice makes claude perfect |
+| 8 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | +712 / 340,426 | An agentic skills framework & software development methodology that works. |
+| 9 | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Java | +68 / 4,005 | Open, Multi-modal Catalog for Data & AI |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +24 / 10,550 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
+| 12 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Python | +22 / 3,506 | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 13 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | +38 / 3,810 | PhysicsNeMo is an open-source framework for researching, implementing, training, and depl… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 5 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust | +670 / 3,051 | A fast, native Microsoft Teams chat client. |
-| 6 | [gofiber/fiber](https://github.com/gofiber/fiber) | Go | +385 / 40,963 | ⚡️ Express inspired web framework written in Go |
-| 7 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +218 / 65,303 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistan… |
-| 8 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +369 / 40,801 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
+| 4 | [php/php-src](https://github.com/php/php-src) | C | +24 / 41,979 | The PHP Interpreter |
+| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +719 / 65,831 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistan… |
+| 11 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | +323 / 41,092 | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code re… |
 
 ## 📌 On a Streak
 
-- [openai/plugins](https://github.com/openai/plugins) — 3 days in a row (3 days total, best rank #1)
-- [mattpocock/skills](https://github.com/mattpocock/skills) — 3 days in a row (19 days total, best rank #1)
-- [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) — 3 days in a row (3 days total, best rank #2)
-- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — 3 days in a row (7 days total, best rank #1)
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 4 days in a row (20 days total, best rank #1)
+- [openai/plugins](https://github.com/openai/plugins) — 4 days in a row (4 days total, best rank #1)
+- [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) — 3 days in a row (3 days total, best rank #3)
+- [aquasecurity/trivy](https://github.com/aquasecurity/trivy) — 3 days in a row (3 days total, best rank #8)
 
 ---
 

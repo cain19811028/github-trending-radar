@@ -232,6 +232,13 @@
     "last_seen": "2026-10-20",
     "streak": 2
    },
+   "Leonxlnx/cinetic": {
+    "best_rank": 2,
+    "days": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "streak": 1
+   },
    "Likely7/Veyra-NRVideo": {
     "best_rank": 11,
     "days": 2,
@@ -308,6 +315,13 @@
     "first_seen": "2026-11-05",
     "last_seen": "2026-11-07",
     "streak": 3
+   },
+   "NVIDIA/physicsnemo": {
+    "best_rank": 13,
+    "days": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "streak": 1
    },
    "NationalSecurityAgency/ghidra": {
     "best_rank": 9,
@@ -661,10 +675,10 @@
    },
    "aquasecurity/trivy": {
     "best_rank": 8,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
-    "streak": 2
+    "last_seen": "2026-12-19",
+    "streak": 3
    },
    "ashhart/TensorFold": {
     "best_rank": 7,
@@ -807,11 +821,11 @@
     "streak": 3
    },
    "commaai/openpilot": {
-    "best_rank": 7,
-    "days": 1,
+    "best_rank": 6,
+    "days": 2,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "streak": 1
+    "last_seen": "2026-12-19",
+    "streak": 2
    },
    "coollabsio/coolify": {
     "best_rank": 9,
@@ -923,6 +937,13 @@
     "days": 1,
     "first_seen": "2026-10-23",
     "last_seen": "2026-10-23",
+    "streak": 1
+   },
+   "fastrepl/anarlog": {
+    "best_rank": 10,
+    "days": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "streak": 1
    },
    "figma/mcp-server-guide": {
@@ -1060,10 +1081,10 @@
    },
    "google-gemini/gemini-skills": {
     "best_rank": 4,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "streak": 1
+    "last_seen": "2026-12-19",
+    "streak": 2
    },
    "google-labs-code/stitch-skills": {
     "best_rank": 3,
@@ -1354,10 +1375,10 @@
    },
    "mattpocock/skills": {
     "best_rank": 1,
-    "days": 19,
+    "days": 20,
     "first_seen": "2026-10-07",
-    "last_seen": "2026-12-18",
-    "streak": 3
+    "last_seen": "2026-12-19",
+    "streak": 4
    },
    "max-sixty/worktrunk": {
     "best_rank": 2,
@@ -1522,10 +1543,10 @@
    },
    "obra/superpowers": {
     "best_rank": 2,
-    "days": 26,
+    "days": 27,
     "first_seen": "2026-10-16",
-    "last_seen": "2026-12-18",
-    "streak": 1
+    "last_seen": "2026-12-19",
+    "streak": 2
    },
    "open-webui/open-webui": {
     "best_rank": 5,
@@ -1550,10 +1571,10 @@
    },
    "openai/plugins": {
     "best_rank": 1,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-16",
-    "last_seen": "2026-12-18",
-    "streak": 3
+    "last_seen": "2026-12-19",
+    "streak": 4
    },
    "openai/skills": {
     "best_rank": 5,
@@ -1606,10 +1627,10 @@
    },
    "php/php-src": {
     "best_rank": 1,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-10-23",
-    "last_seen": "2026-10-24",
-    "streak": 2
+    "last_seen": "2026-12-19",
+    "streak": 1
    },
    "pingdotgg/t3code": {
     "best_rank": 4,
@@ -1753,10 +1774,10 @@
    },
    "shanraisshan/claude-code-best-practice": {
     "best_rank": 3,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-18",
-    "streak": 2
+    "last_seen": "2026-12-19",
+    "streak": 3
    },
    "sherlock-project/sherlock": {
     "best_rank": 1,
@@ -1926,6 +1947,13 @@
     "last_seen": "2026-10-10",
     "streak": 1
    },
+   "unitycatalog/unitycatalog": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "streak": 1
+   },
    "unslothai/unsloth": {
     "best_rank": 3,
     "days": 5,
@@ -1963,9 +1991,9 @@
    },
    "vllm-project/vllm-ascend": {
     "best_rank": 10,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-17",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-19",
     "streak": 1
    },
    "vorssaint/vorssaint-utils": {

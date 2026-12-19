@@ -1,0 +1,269 @@
+{
+ "date": "2026-12-19",
+ "fetched_at": "2026-12-19T08:00:33+08:00",
+ "boards": {
+  "all": [
+   {
+    "rank": 1,
+    "name": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 352022,
+    "forks": 29848,
+    "stars_today": 1243,
+    "created_at": "2026-02-03T11:15:53Z",
+    "topics": [],
+    "is_ai": true
+   },
+   {
+    "rank": 2,
+    "name": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 3991,
+    "forks": 273,
+    "stars_today": 677,
+    "created_at": "2026-09-28T22:57:22Z",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "claude-skills",
+     "launch-video",
+     "motion-design",
+     "remotion"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 3,
+    "name": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 11991,
+    "forks": 1401,
+    "stars_today": 1136,
+    "created_at": "2026-03-04T21:52:32Z",
+    "topics": [],
+    "is_ai": true
+   },
+   {
+    "rank": 4,
+    "name": "php/php-src",
+    "description": "The PHP Interpreter",
+    "language": "C",
+    "stars": 41979,
+    "forks": 8563,
+    "stars_today": 24,
+    "created_at": "2011-06-16T01:52:25Z",
+    "topics": [],
+    "is_ai": false
+   },
+   {
+    "rank": 5,
+    "name": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 6566,
+    "forks": 676,
+    "stars_today": 718,
+    "created_at": "2026-02-06T04:17:28Z",
+    "topics": [
+     "gemini",
+     "gemini-api",
+     "skills"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 6,
+    "name": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars": 65831,
+    "forks": 11615,
+    "stars_today": 719,
+    "created_at": "2016-11-24T01:33:30Z",
+    "topics": [
+     "driver-assistance-systems",
+     "robotics",
+     "advanced-driver-assistance-systems"
+    ],
+    "is_ai": false
+   },
+   {
+    "rank": 7,
+    "name": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 73548,
+    "forks": 7143,
+    "stars_today": 1184,
+    "created_at": "2025-10-31T14:15:28Z",
+    "topics": [
+     "claude-ai",
+     "claude-code",
+     "best-practices",
+     "claude",
+     "claude-code-best-practices",
+     "agentic-engineering",
+     "anthropic",
+     "claude-code-agents",
+     "claude-code-commands",
+     "claude-code-skills",
+     "vibe-coding",
+     "boris",
+     "agentic-ai",
+     "agentic-coding",
+     "agentic-workflow",
+     "ai",
+     "context-engineering",
+     "pakistan",
+     "pakistani-developer",
+     "ai-agents"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 8,
+    "name": "obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 340426,
+    "forks": 30301,
+    "stars_today": 712,
+    "created_at": "2025-10-09T19:45:18Z",
+    "topics": [
+     "ai",
+     "brainstorming",
+     "coding",
+     "obra",
+     "sdlc",
+     "skills",
+     "superpowers",
+     "subagent-driven-development"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 9,
+    "name": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "language": "Java",
+    "stars": 4005,
+    "forks": 753,
+    "stars_today": 68,
+    "created_at": "2024-06-13T14:39:25Z",
+    "topics": [
+     "apache-iceberg",
+     "apache-spark",
+     "catalog-managed-tables",
+     "delta-lake",
+     "iceberg-rest-catalog",
+     "unity-catalog"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 10,
+    "name": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 10550,
+    "forks": 884,
+    "stars_today": 24,
+    "created_at": "2024-12-09T02:51:21Z",
+    "topics": [
+     "local-first",
+     "notetaking",
+     "open-source",
+     "rust",
+     "typescript",
+     "ai-notetaker",
+     "byok",
+     "gpui",
+     "mcp",
+     "meeting-notes",
+     "privacy",
+     "sqlite",
+     "whisper"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 11,
+    "name": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 41092,
+    "forks": 1090,
+    "stars_today": 323,
+    "created_at": "2019-04-11T01:01:07Z",
+    "topics": [
+     "security",
+     "security-tools",
+     "docker",
+     "containers",
+     "vulnerability-scanners",
+     "vulnerability-detection",
+     "vulnerability",
+     "golang",
+     "go",
+     "kubernetes",
+     "hacktoberfest",
+     "devsecops",
+     "misconfiguration",
+     "infrastructure-as-code",
+     "iac"
+    ],
+    "is_ai": false
+   },
+   {
+    "rank": 12,
+    "name": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "stars": 3506,
+    "forks": 3081,
+    "stars_today": 22,
+    "created_at": "2025-01-29T10:44:12Z",
+    "topics": [
+     "inference",
+     "llm",
+     "llm-serving",
+     "llmops",
+     "mlops",
+     "model-serving",
+     "transformer",
+     "vllm"
+    ],
+    "is_ai": true
+   },
+   {
+    "rank": 13,
+    "name": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "language": "Python",
+    "stars": 3810,
+    "forks": 892,
+    "stars_today": 38,
+    "created_at": "2023-01-26T20:34:45Z",
+    "topics": [
+     "deep-learning",
+     "machine-learning",
+     "nvidia-gpu",
+     "physics",
+     "pytorch",
+     "nvidia-warp",
+     "cfd",
+     "pde",
+     "physics-ai",
+     "scientific-machine-learning",
+     "sciml",
+     "weather",
+     "structural-engineering"
+    ],
+    "is_ai": true
+   }
+  ]
+ }
+}
