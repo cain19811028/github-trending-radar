@@ -1,6 +1,13 @@
 {
  "boards": {
   "all": {
+   "0x4m4/hexstrike-ai": {
+    "best_rank": 10,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "streak": 1
+   },
    "AgriciDaniel/claude-seo": {
     "best_rank": 11,
     "days": 1,
@@ -169,6 +176,20 @@
     "last_seen": "2026-11-01",
     "streak": 5
    },
+   "HKUDS/Vibe-Trading": {
+    "best_rank": 14,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "streak": 1
+   },
+   "HiveForensics-AI/knolo-core": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "streak": 1
+   },
    "Infisical/infisical": {
     "best_rank": 1,
     "days": 4,
@@ -234,10 +255,10 @@
    },
    "Leonxlnx/cinetic": {
     "best_rank": 2,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "streak": 1
+    "last_seen": "2026-12-20",
+    "streak": 2
    },
    "Likely7/Veyra-NRVideo": {
     "best_rank": 11,
@@ -317,11 +338,11 @@
     "streak": 3
    },
    "NVIDIA/physicsnemo": {
-    "best_rank": 13,
-    "days": 1,
+    "best_rank": 8,
+    "days": 2,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "streak": 1
+    "last_seen": "2026-12-20",
+    "streak": 2
    },
    "NationalSecurityAgency/ghidra": {
     "best_rank": 9,
@@ -653,10 +674,10 @@
     "streak": 4
    },
    "antirez/ds4": {
-    "best_rank": 15,
-    "days": 1,
+    "best_rank": 9,
+    "days": 2,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-10-05",
+    "last_seen": "2026-12-20",
     "streak": 1
    },
    "antoniaci/blackbird": {
@@ -822,10 +843,10 @@
    },
    "commaai/openpilot": {
     "best_rank": 6,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "streak": 2
+    "last_seen": "2026-12-20",
+    "streak": 3
    },
    "coollabsio/coolify": {
     "best_rank": 9,
@@ -940,11 +961,11 @@
     "streak": 1
    },
    "fastrepl/anarlog": {
-    "best_rank": 10,
-    "days": 1,
+    "best_rank": 7,
+    "days": 2,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-19",
-    "streak": 1
+    "last_seen": "2026-12-20",
+    "streak": 2
    },
    "figma/mcp-server-guide": {
     "best_rank": 11,
@@ -1081,10 +1102,10 @@
    },
    "google-gemini/gemini-skills": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-19",
-    "streak": 2
+    "last_seen": "2026-12-20",
+    "streak": 3
    },
    "google-labs-code/stitch-skills": {
     "best_rank": 3,
@@ -1099,6 +1120,13 @@
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-19",
     "streak": 3
+   },
+   "google/GNM": {
+    "best_rank": 1,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "streak": 1
    },
    "google/skills": {
     "best_rank": 3,
@@ -1196,6 +1224,13 @@
     "days": 1,
     "first_seen": "2026-10-15",
     "last_seen": "2026-10-15",
+    "streak": 1
+   },
+   "immich-app/immich": {
+    "best_rank": 12,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
     "streak": 1
    },
    "jackwener/OpenCLI": {
@@ -1375,10 +1410,10 @@
    },
    "mattpocock/skills": {
     "best_rank": 1,
-    "days": 20,
+    "days": 21,
     "first_seen": "2026-10-07",
-    "last_seen": "2026-12-19",
-    "streak": 4
+    "last_seen": "2026-12-20",
+    "streak": 5
    },
    "max-sixty/worktrunk": {
     "best_rank": 2,
@@ -1765,6 +1800,13 @@
     "last_seen": "2026-11-06",
     "streak": 2
    },
+   "seemoo-lab/openhaystack": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "streak": 1
+   },
    "shadcn/improve": {
     "best_rank": 4,
     "days": 1,
@@ -1791,6 +1833,13 @@
     "days": 8,
     "first_seen": "2026-10-20",
     "last_seen": "2026-12-16",
+    "streak": 1
+   },
+   "sickn33/agentic-awesome-skills": {
+    "best_rank": 3,
+    "days": 1,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
     "streak": 1
    },
    "solidjs/solid": {
