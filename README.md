@@ -1,55 +1,53 @@
-# 🔭 GitHub Trending Radar — 2026-12-20
+# 🔭 GitHub Trending Radar — 2026-12-21
 
-14 trending · 10 AI-related · 7 new today
+14 trending · 10 AI-related · 4 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [google/GNM](https://github.com/google/GNM) | Python | +351 / 2,921 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| 3 | 🤖 [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +91 / 52,139 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… |
-| 4 | 🤖 [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +21 / 446 | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
-| 10 | 🤖 [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Python | +299 / 15,725 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copil… |
-| 11 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Swift | +128 / 14,941 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via A… |
-| 12 | [immich-app/immich](https://github.com/immich-app/immich) | TypeScript | +165 / 122,302 | High performance self-hosted photo and video management solution. |
-| 14 | 🤖 [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +78 / 40,694 | "Vibe-Trading: Your Personal Trading Agent" |
+| 5 | 🤖 [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +180 / 23,045 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
+| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +352 / 30,884 |  |
+| 12 | 🤖 [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +511 / 2,921 | The #1 Open Source Pentest Harness |
+| 13 | [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | Assembly | +42 / 926 | Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete.… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,319 / 5,283 | +25% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
-| [google/GNM](https://github.com/google/GNM) | Python | +351 / 2,921 | +12% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +327 / 792 | +41% in a day | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
+| [google/GNM](https://github.com/google/GNM) | Python | +1,240 / 4,183 | +30% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,369 / 6,827 | +20% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +511 / 2,921 | +17% in a day | The #1 Open Source Pentest Harness |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,319 / 5,283 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +91 / 52,139 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… |
-| 4 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +21 / 446 | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
-| 5 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,170 / 353,049 | Skills for Real Engineers. Straight from my .agents directory. |
-| 7 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +595 / 11,082 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
-| 8 | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | Python | +304 / 4,116 | PhysicsNeMo is an open-source framework for researching, implementing, training, and depl… |
-| 9 | [antirez/ds4](https://github.com/antirez/ds4) | C | +77 / 24,855 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 10 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Python | +299 / 15,725 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copil… |
-| 13 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Python | +464 / 7,081 | Skills for the Gemini API, SDK and model/agent interactions |
-| 14 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +78 / 40,694 | "Vibe-Trading: Your Personal Trading Agent" |
+| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +327 / 792 | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
+| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,369 / 6,827 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | TypeScript | +57 / 23,332 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
+| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +180 / 23,045 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
+| 6 | [antirez/ds4](https://github.com/antirez/ds4) | C | +202 / 25,043 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +613 / 52,750 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… |
+| 9 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Python | +188 / 12,944 | claude-red is a curated library of offensive security skills designed for the Claude skil… |
+| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +533 / 11,750 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
+| 12 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +511 / 2,921 | The #1 Open Source Pentest Harness |
+| 14 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | +659 / 131,458 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [google/GNM](https://github.com/google/GNM) | Python | +351 / 2,921 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| 6 | [commaai/openpilot](https://github.com/commaai/openpilot) | Python | +382 / 66,194 | openpilot is an operating system for robotics. Currently, it upgrades the driver assistan… |
-| 11 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | Swift | +128 / 14,941 | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via A… |
-| 12 | [immich-app/immich](https://github.com/immich-app/immich) | TypeScript | +165 / 122,302 | High performance self-hosted photo and video management solution. |
+| 1 | [google/GNM](https://github.com/google/GNM) | Python | +1,240 / 4,183 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +352 / 30,884 |  |
+| 11 | [immich-app/immich](https://github.com/immich-app/immich) | TypeScript | +682 / 122,945 | High performance self-hosted photo and video management solution. |
+| 13 | [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | Assembly | +42 / 926 | Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete.… |
 
 ## 📌 On a Streak
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) — 5 days in a row (21 days total, best rank #1)
-- [commaai/openpilot](https://github.com/commaai/openpilot) — 3 days in a row (3 days total, best rank #6)
-- [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) — 3 days in a row (3 days total, best rank #4)
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 3 days in a row (3 days total, best rank #2)
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 3 days in a row (3 days total, best rank #7)
 
 ---
 
