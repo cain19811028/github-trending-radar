@@ -1,53 +1,56 @@
-# 🔭 GitHub Trending Radar — 2026-12-21
+# 🔭 GitHub Trending Radar — 2026-12-22
 
-14 trending · 10 AI-related · 4 new today
+15 trending · 13 AI-related · 4 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 5 | 🤖 [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +180 / 23,045 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +352 / 30,884 |  |
-| 12 | 🤖 [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +511 / 2,921 | The #1 Open Source Pentest Harness |
-| 13 | [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | Assembly | +42 / 926 | Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete.… |
+| 7 | 🤖 [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +678 / 11,862 | the LLM vulnerability scanner |
+| 11 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | Go | +159 / 1,708 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no A… |
+| 13 | 🤖 [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +396 / 11,581 | A high-performance distributed file system designed to address the challenges of AI train… |
+| 15 | 🤖 [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +505 / 12,411 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding … |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +327 / 792 | +41% in a day | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
-| [google/GNM](https://github.com/google/GNM) | Python | +1,240 / 4,183 | +30% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,369 / 6,827 | +20% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +511 / 2,921 | +17% in a day | The #1 Open Source Pentest Harness |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +471 / 1,181 | +40% in a day | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
+| [google/GNM](https://github.com/google/GNM) | Python | +1,839 / 6,569 | +28% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,134 / 4,053 | +28% in a day | The #1 Open Source Pentest Harness |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,926 / 8,781 | +22% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +327 / 792 | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,369 / 6,827 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | TypeScript | +57 / 23,332 | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. |
-| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +180 / 23,045 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
-| 6 | [antirez/ds4](https://github.com/antirez/ds4) | C | +202 / 25,043 | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | +613 / 52,750 | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core a… |
-| 9 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Python | +188 / 12,944 | claude-red is a curated library of offensive security skills designed for the Claude skil… |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +533 / 11,750 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
-| 12 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +511 / 2,921 | The #1 Open Source Pentest Harness |
-| 14 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | +659 / 131,458 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice… |
+| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,926 / 8,781 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 3 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,134 / 4,053 | The #1 Open Source Pentest Harness |
+| 4 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | +1,640 / 133,111 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice… |
+| 5 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +793 / 12,515 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
+| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +311 / 41,679 | "Vibe-Trading: Your Personal Trading Agent" |
+| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +678 / 11,862 | the LLM vulnerability scanner |
+| 8 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Python | +115 / 5,660 | Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the… |
+| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | +616 / 326,297 | The agent harness performance optimization system. Skills, instincts, memory, security, a… |
+| 10 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +442 / 23,421 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
+| 12 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +471 / 1,181 | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
+| 13 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +396 / 11,581 | A high-performance distributed file system designed to address the challenges of AI train… |
+| 14 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Python | +137 / 78,120 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis… |
+| 15 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +505 / 12,411 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding … |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [google/GNM](https://github.com/google/GNM) | Python | +1,240 / 4,183 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +352 / 30,884 |  |
-| 11 | [immich-app/immich](https://github.com/immich-app/immich) | TypeScript | +682 / 122,945 | High performance self-hosted photo and video management solution. |
-| 13 | [ZigZagBoi1/V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) | Assembly | +42 / 926 | Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete.… |
+| 2 | [google/GNM](https://github.com/google/GNM) | Python | +1,839 / 6,569 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| 11 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | Go | +159 / 1,708 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no A… |
 
 ## 📌 On a Streak
 
-- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 3 days in a row (3 days total, best rank #2)
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 3 days in a row (3 days total, best rank #7)
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 4 days in a row (4 days total, best rank #1)
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 4 days in a row (4 days total, best rank #5)
+- [google/GNM](https://github.com/google/GNM) — 3 days in a row (3 days total, best rank #1)
+- [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) — 3 days in a row (3 days total, best rank #2)
 
 ---
 
