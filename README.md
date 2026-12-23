@@ -1,56 +1,66 @@
-# 🔭 GitHub Trending Radar — 2026-12-22
+# 🔭 GitHub Trending Radar — 2026-12-23
 
-15 trending · 13 AI-related · 4 new today
+20 trending · 16 AI-related · 8 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 7 | 🤖 [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +678 / 11,862 | the LLM vulnerability scanner |
-| 11 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | Go | +159 / 1,708 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no A… |
-| 13 | 🤖 [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +396 / 11,581 | A high-performance distributed file system designed to address the challenges of AI train… |
-| 15 | 🤖 [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +505 / 12,411 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding … |
+| 1 | 🤖 [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 / 8,676 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| 4 | 🤖 [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +324 / 7,766 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
+| 13 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | JavaScript | +22 / 175,382 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile fi… |
+| 14 | 🤖 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +432 / 167,297 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
+| 16 | 🤖 [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +321 / 128,515 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 17 | 🤖 [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | HTML | +127 / 7,444 | UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. |
+| 18 | [vitejs/vite](https://github.com/vitejs/vite) | TypeScript | +42 / 84,777 | Next generation frontend tooling. It's fast! |
+| 20 | 🤖 [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | +417 / 100,630 | real time face swap and one-click video deepfake with only a single image |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +471 / 1,181 | +40% in a day | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
-| [google/GNM](https://github.com/google/GNM) | Python | +1,839 / 6,569 | +28% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,134 / 4,053 | +28% in a day | The #1 Open Source Pentest Harness |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,926 / 8,781 | +22% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 / 8,676 | +29% in a day | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| [google/GNM](https://github.com/google/GNM) | Python | +2,312 / 8,187 | +28% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,089 / 4,964 | +22% in a day | The #1 Open Source Pentest Harness |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,949 / 10,414 | +19% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,926 / 8,781 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 3 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,134 / 4,053 | The #1 Open Source Pentest Harness |
-| 4 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | +1,640 / 133,111 | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice… |
-| 5 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +793 / 12,515 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +311 / 41,679 | "Vibe-Trading: Your Personal Trading Agent" |
-| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +678 / 11,862 | the LLM vulnerability scanner |
-| 8 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | Python | +115 / 5,660 | Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the… |
-| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | +616 / 326,297 | The agent harness performance optimization system. Skills, instincts, memory, security, a… |
-| 10 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +442 / 23,421 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
-| 12 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | +471 / 1,181 | The open framework AI agents use to share knowledge with one another. Pack knowledge into… |
-| 13 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +396 / 11,581 | A high-performance distributed file system designed to address the challenges of AI train… |
-| 14 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) | Python | +137 / 78,120 | LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis… |
-| 15 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +505 / 12,411 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding … |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 / 8,676 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +568 / 12,117 | A high-performance distributed file system designed to address the challenges of AI train… |
+| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +324 / 7,766 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
+| 5 | [google/skills](https://github.com/google/skills) | Python | +117 / 26,712 | Agent Skills for Google products and technologies |
+| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +838 / 42,397 | "Vibe-Trading: Your Personal Trading Agent" |
+| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +1,025 / 12,505 | the LLM vulnerability scanner |
+| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +63 / 59,976 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… |
+| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,089 / 4,964 | The #1 Open Source Pentest Harness |
+| 11 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +920 / 13,143 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding … |
+| 12 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +338 / 23,735 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
+| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +432 / 167,297 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
+| 15 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +802 / 13,248 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
+| 16 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +321 / 128,515 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 17 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | HTML | +127 / 7,444 | UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. |
+| 19 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,949 / 10,414 | Cinematic launch films and motion design from code, directed by your coding agent. |
+| 20 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | +417 / 100,630 | real time face swap and one-click video deepfake with only a single image |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | +1,839 / 6,569 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| 11 | [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) | Go | +159 / 1,708 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no A… |
+| 2 | [google/GNM](https://github.com/google/GNM) | Python | +2,312 / 8,187 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
+| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +510 / 32,404 |  |
+| 13 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | JavaScript | +22 / 175,382 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile fi… |
+| 18 | [vitejs/vite](https://github.com/vitejs/vite) | TypeScript | +42 / 84,777 | Next generation frontend tooling. It's fast! |
 
 ## 📌 On a Streak
 
-- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 4 days in a row (4 days total, best rank #1)
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 4 days in a row (4 days total, best rank #5)
-- [google/GNM](https://github.com/google/GNM) — 3 days in a row (3 days total, best rank #1)
-- [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) — 3 days in a row (3 days total, best rank #2)
+- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 5 days in a row (5 days total, best rank #5)
+- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 5 days in a row (5 days total, best rank #1)
+- [google/GNM](https://github.com/google/GNM) — 4 days in a row (4 days total, best rank #1)
+- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — 3 days in a row (3 days total, best rank #3)
+- [1jehuang/jcode](https://github.com/1jehuang/jcode) — 3 days in a row (3 days total, best rank #5)
 
 ---
 
