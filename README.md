@@ -1,66 +1,66 @@
-# 🔭 GitHub Trending Radar — 2026-12-23
+# 🔭 GitHub Trending Radar — 2026-12-24
 
-20 trending · 16 AI-related · 8 new today
+23 trending · 11 AI-related · 12 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | 🤖 [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 / 8,676 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
-| 4 | 🤖 [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +324 / 7,766 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
-| 13 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | JavaScript | +22 / 175,382 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile fi… |
-| 14 | 🤖 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +432 / 167,297 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
-| 16 | 🤖 [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +321 / 128,515 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 17 | 🤖 [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | HTML | +127 / 7,444 | UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. |
-| 18 | [vitejs/vite](https://github.com/vitejs/vite) | TypeScript | +42 / 84,777 | Next generation frontend tooling. It's fast! |
-| 20 | 🤖 [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | +417 / 100,630 | real time face swap and one-click video deepfake with only a single image |
+| 1 | 🤖 [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +14 / 29,408 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables t… |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | +34 / 30,109 | Data validation using Python type hints |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | +17 / 34,433 | Apache Kafka - A distributed event streaming platform |
+| 6 | [golang/go](https://github.com/golang/go) | Go | +45 / 138,384 | The Go programming language |
+| 7 | 🤖 [dmlc/xgboost](https://github.com/dmlc/xgboost) | C++ | +5 / 29,150 | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Pyt… |
+| 10 | [electron/electron](https://github.com/electron/electron) | C++ | +17 / 124,498 | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
+| 11 | [eslint/eslint](https://github.com/eslint/eslint) | JavaScript | +4 / 27,770 | Find and fix problems in your JavaScript code. |
+| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | +14 / 90,847 | The world’s fastest framework for building websites. |
+| 15 | [mongodb/mongo](https://github.com/mongodb/mongo) | C++ | +7 / 28,770 | The MongoDB Database |
+| 16 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Java | +23 / 38,564 | Open Source Identity and Access Management For Modern Applications and Services |
+| 22 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript | +150 / 122,266 | JavaScript 3D Library. |
+| 23 | [evanw/esbuild](https://github.com/evanw/esbuild) | Go | +4 / 40,302 | An extremely fast bundler for the web |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 / 8,676 | +29% in a day | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
-| [google/GNM](https://github.com/google/GNM) | Python | +2,312 / 8,187 | +28% in a day | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,089 / 4,964 | +22% in a day | The #1 Open Source Pentest Harness |
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,949 / 10,414 | +19% in a day | Cinematic launch films and motion design from code, directed by your coding agent. |
+| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,957 / 11,132 | +27% in a day | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,518 / 8,676 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
-| 3 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | C++ | +568 / 12,117 | A high-performance distributed file system designed to address the challenges of AI train… |
-| 4 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +324 / 7,766 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
-| 5 | [google/skills](https://github.com/google/skills) | Python | +117 / 26,712 | Agent Skills for Google products and technologies |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Python | +838 / 42,397 | "Vibe-Trading: Your Personal Trading Agent" |
-| 7 | [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | +1,025 / 12,505 | the LLM vulnerability scanner |
-| 9 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +63 / 59,976 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… |
-| 10 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | +1,089 / 4,964 | The #1 Open Source Pentest Harness |
-| 11 | [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | +920 / 13,143 | Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding … |
-| 12 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | +338 / 23,735 | High performance coding agent harness written in Rust, built for heavy multi-agent dev wo… |
-| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +432 / 167,297 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
-| 15 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +802 / 13,248 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
-| 16 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +321 / 128,515 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 17 | [Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev) | HTML | +127 / 7,444 | UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow. |
-| 19 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | +1,949 / 10,414 | Cinematic launch films and motion design from code, directed by your coding agent. |
-| 20 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | +417 / 100,630 | real time face swap and one-click video deepfake with only a single image |
+| 1 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +14 / 29,408 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables t… |
+| 7 | [dmlc/xgboost](https://github.com/dmlc/xgboost) | C++ | +5 / 29,150 | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Pyt… |
+| 8 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | +55 / 99,410 | A high-throughput and memory-efficient inference and serving engine for LLMs |
+| 9 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | TypeScript | +139 / 215,110 | Fair-code workflow automation platform with native AI capabilities. Combine visual buildi… |
+| 12 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | Rust | +649 / 110,030 | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign mon… |
+| 14 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,249 / 168,500 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
+| 17 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +851 / 8,558 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
+| 18 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +2,957 / 11,132 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| 19 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +526 / 128,956 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 20 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | TypeScript | +34 / 59,204 | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, M… |
+| 21 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +414 / 60,346 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | [google/GNM](https://github.com/google/GNM) | Python | +2,312 / 8,187 | An open ecosystem of parametric human models and perception stacks, starting with GNM Hea… |
-| 8 | [google-research/harness2](https://github.com/google-research/harness2) | Python | +510 / 32,404 |  |
-| 13 | [twbs/bootstrap](https://github.com/twbs/bootstrap) | JavaScript | +22 / 175,382 | The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile fi… |
-| 18 | [vitejs/vite](https://github.com/vitejs/vite) | TypeScript | +42 / 84,777 | Next generation frontend tooling. It's fast! |
+| 2 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | Python | +34 / 30,109 | Data validation using Python type hints |
+| 3 | [apache/kafka](https://github.com/apache/kafka) | Java | +17 / 34,433 | Apache Kafka - A distributed event streaming platform |
+| 4 | [solidjs/solid](https://github.com/solidjs/solid) | TypeScript | +1 / 37,174 | A declarative, efficient, and flexible JavaScript library for building user interfaces. |
+| 5 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | JavaScript | +24 / 90,218 | web development for the rest of us |
+| 6 | [golang/go](https://github.com/golang/go) | Go | +45 / 138,384 | The Go programming language |
+| 10 | [electron/electron](https://github.com/electron/electron) | C++ | +17 / 124,498 | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
+| 11 | [eslint/eslint](https://github.com/eslint/eslint) | JavaScript | +4 / 27,770 | Find and fix problems in your JavaScript code. |
+| 13 | [gohugoio/hugo](https://github.com/gohugoio/hugo) | Go | +14 / 90,847 | The world’s fastest framework for building websites. |
+| 15 | [mongodb/mongo](https://github.com/mongodb/mongo) | C++ | +7 / 28,770 | The MongoDB Database |
+| 16 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | Java | +23 / 38,564 | Open Source Identity and Access Management For Modern Applications and Services |
+| 22 | [mrdoob/three.js](https://github.com/mrdoob/three.js) | JavaScript | +150 / 122,266 | JavaScript 3D Library. |
+| 23 | [evanw/esbuild](https://github.com/evanw/esbuild) | Go | +4 / 40,302 | An extremely fast bundler for the web |
 
 ## 📌 On a Streak
 
-- [fastrepl/anarlog](https://github.com/fastrepl/anarlog) — 5 days in a row (5 days total, best rank #5)
-- [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) — 5 days in a row (5 days total, best rank #1)
-- [google/GNM](https://github.com/google/GNM) — 4 days in a row (4 days total, best rank #1)
-- [openhackai/OpenHack](https://github.com/openhackai/OpenHack) — 3 days in a row (3 days total, best rank #3)
-- [1jehuang/jcode](https://github.com/1jehuang/jcode) — 3 days in a row (3 days total, best rank #5)
+_None today._
 
 ---
 
