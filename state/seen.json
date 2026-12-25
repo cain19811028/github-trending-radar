@@ -52,9 +52,9 @@
    },
    "BerriAI/litellm": {
     "best_rank": 7,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-10-10",
-    "last_seen": "2026-10-10",
+    "last_seen": "2026-12-25",
     "streak": 1
    },
    "BitterSecurity/Decepticon": {
@@ -339,10 +339,10 @@
    },
    "NVIDIA/NOCA": {
     "best_rank": 1,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
-    "streak": 2
+    "last_seen": "2026-12-25",
+    "streak": 3
    },
    "NVIDIA/OpenShell": {
     "best_rank": 2,
@@ -535,9 +535,9 @@
    },
    "Thysrael/Horizon": {
     "best_rank": 15,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-11-05",
-    "last_seen": "2026-11-05",
+    "last_seen": "2026-12-25",
     "streak": 1
    },
    "Tracer-Cloud/opensre": {
@@ -647,10 +647,10 @@
    },
    "alibaba/open-code-review": {
     "best_rank": 1,
-    "days": 8,
+    "days": 9,
     "first_seen": "2026-10-10",
-    "last_seen": "2026-12-24",
-    "streak": 2
+    "last_seen": "2026-12-25",
+    "streak": 3
    },
    "andrewyng/openworker": {
     "best_rank": 3,
@@ -715,12 +715,19 @@
     "last_seen": "2026-10-24",
     "streak": 2
    },
+   "anthropics/sandbox-runtime": {
+    "best_rank": 15,
+    "days": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "streak": 1
+   },
    "anthropics/skills": {
     "best_rank": 1,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-10-31",
-    "last_seen": "2026-11-11",
-    "streak": 4
+    "last_seen": "2026-12-25",
+    "streak": 1
    },
    "antirez/ds4": {
     "best_rank": 6,
@@ -975,11 +982,11 @@
     "streak": 2
    },
    "earendil-works/pi": {
-    "best_rank": 16,
-    "days": 2,
+    "best_rank": 5,
+    "days": 3,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
-    "streak": 2
+    "last_seen": "2026-12-25",
+    "streak": 3
    },
    "earthtojake/text-to-cad": {
     "best_rank": 3,
@@ -1051,6 +1058,13 @@
     "last_seen": "2026-10-31",
     "streak": 1
    },
+   "f/prompts.chat": {
+    "best_rank": 8,
+    "days": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "streak": 1
+   },
    "fastapi/fastapi": {
     "best_rank": 7,
     "days": 1,
@@ -1060,10 +1074,10 @@
    },
    "fastrepl/anarlog": {
     "best_rank": 5,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-12-19",
-    "last_seen": "2026-12-23",
-    "streak": 5
+    "last_seen": "2026-12-25",
+    "streak": 1
    },
    "figma/mcp-server-guide": {
     "best_rank": 11,
@@ -1205,6 +1219,13 @@
     "last_seen": "2026-11-11",
     "streak": 3
    },
+   "google-gemini/demolab": {
+    "best_rank": 2,
+    "days": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "streak": 1
+   },
    "google-gemini/gemini-cli": {
     "best_rank": 8,
     "days": 1,
@@ -1249,9 +1270,9 @@
    },
    "google/skills": {
     "best_rank": 3,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-11-06",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "streak": 1
    },
    "grafana/loki": {
@@ -1262,10 +1283,10 @@
     "streak": 1
    },
    "hacksider/Deep-Live-Cam": {
-    "best_rank": 20,
-    "days": 1,
+    "best_rank": 9,
+    "days": 2,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-25",
     "streak": 1
    },
    "harry0703/MoneyPrinterTurbo": {
@@ -1417,10 +1438,10 @@
    },
    "kalil0321/reverse-api-engineer": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
-    "streak": 2
+    "last_seen": "2026-12-25",
+    "streak": 3
    },
    "karpathy/nanochat": {
     "best_rank": 14,
@@ -1696,11 +1717,11 @@
     "streak": 1
    },
    "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "best_rank": 14,
-    "days": 2,
+    "best_rank": 1,
+    "days": 3,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-24",
-    "streak": 2
+    "last_seen": "2026-12-25",
+    "streak": 3
    },
    "nginx/nginx": {
     "best_rank": 7,
@@ -1844,10 +1865,10 @@
    },
    "pingdotgg/t3code": {
     "best_rank": 4,
-    "days": 6,
+    "days": 7,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-11-03",
-    "streak": 4
+    "last_seen": "2026-12-25",
+    "streak": 1
    },
    "pollen-robotics/microduck": {
     "best_rank": 5,
@@ -1889,6 +1910,13 @@
     "days": 1,
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-19",
+    "streak": 1
+   },
+   "pydantic/monty": {
+    "best_rank": 16,
+    "days": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
     "streak": 1
    },
    "pydantic/pydantic": {
@@ -2040,10 +2068,10 @@
    },
    "stablyai/orca": {
     "best_rank": 3,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-10-18",
-    "last_seen": "2026-10-22",
-    "streak": 5
+    "last_seen": "2026-12-25",
+    "streak": 1
    },
    "storytold/artcraft": {
     "best_rank": 3,
@@ -2274,6 +2302,13 @@
     "days": 1,
     "first_seen": "2026-10-20",
     "last_seen": "2026-10-20",
+    "streak": 1
+   },
+   "x119/OpenIHU": {
+    "best_rank": 18,
+    "days": 1,
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
     "streak": 1
    },
    "xerj-org/xerj": {
