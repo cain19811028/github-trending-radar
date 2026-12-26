@@ -1,59 +1,54 @@
-# 🔭 GitHub Trending Radar — 2026-12-25
+# 🔭 GitHub Trending Radar — 2026-12-26
 
-18 trending · 16 AI-related · 5 new today
+15 trending · 13 AI-related · 5 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 2 | 🤖 [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +560 / 9,365 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| 8 | 🤖 [f/prompts.chat](https://github.com/f/prompts.chat) | MDX | +127 / 181,095 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. … |
-| 15 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | TypeScript | +435 / 8,350 | A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitr… |
-| 16 | 🤖 [pydantic/monty](https://github.com/pydantic/monty) | Rust | +118 / 9,852 | A secure Python sandbox, written in Rust, for code written by AI. |
-| 18 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Python | +37 / 226 | Take control of your Volvo. |
+| 2 | 🤖 [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Dart | +2,375 / 77,590 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 8 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | C | +281 / 3,752 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satell… |
+| 9 | 🤖 [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | TypeScript | +83 / 9,654 | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel … |
+| 11 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Go | +340 / 2,471 | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Moz… |
+| 14 | 🤖 [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +142 / 7,395 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [x119/OpenIHU](https://github.com/x119/OpenIHU) | Python | +37 / 226 | +16% in a day | Take control of your Volvo. |
-| [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +1,669 / 12,274 | +14% in a day | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
+| [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Go | +340 / 2,471 | +14% in a day | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Moz… |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,504 / 11,490 | +13% in a day | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,251 / 169,978 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
-| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +560 / 9,365 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| 3 | [google/skills](https://github.com/google/skills) | Python | +267 / 27,431 | Agent Skills for Google products and technologies |
-| 4 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | +1,669 / 12,274 | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and… |
-| 5 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | +422 / 129,383 | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 6 | [stablyai/orca](https://github.com/stablyai/orca) | TypeScript | +3,035 / 210,714 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy… |
-| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +986 / 9,954 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
-| 8 | [f/prompts.chat](https://github.com/f/prompts.chat) | MDX | +127 / 181,095 | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. … |
-| 9 | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | Python | +450 / 101,881 | real time face swap and one-click video deepfake with only a single image |
-| 10 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +444 / 60,836 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… |
-| 11 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Python | +75 / 65,772 | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (… |
-| 12 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | +373 / 14,156 | Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & … |
-| 13 | [anthropics/skills](https://github.com/anthropics/skills) | Python | +414 / 211,868 | Public repository for Agent Skills |
-| 14 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | +1,051 / 110,972 | The best way to control Claude Code, Codex and more from any computer or phone |
-| 16 | [pydantic/monty](https://github.com/pydantic/monty) | Rust | +118 / 9,852 | A secure Python sandbox, written in Rust, for code written by AI. |
-| 17 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +361 / 16,911 | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI … |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +950 / 18,013 | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI … |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | Dart | +2,375 / 77,590 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| 3 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +870 / 10,175 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
+| 4 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | +469 / 61,263 | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code revie… |
+| 5 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | Python | +69 / 30,302 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables t… |
+| 6 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | +1,962 / 171,737 | An AI skill that provides design intelligence for building professional UI/UX across mult… |
+| 7 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | +1,504 / 11,490 | Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curs… |
+| 9 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | TypeScript | +83 / 9,654 | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel … |
+| 10 | [pydantic/monty](https://github.com/pydantic/monty) | Rust | +294 / 10,203 | A secure Python sandbox, written in Rust, for code written by AI. |
+| 12 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | +354 / 25,983 | The Open Standard for Generative UI |
+| 13 | [BerriAI/litellm](https://github.com/BerriAI/litellm) | Python | +271 / 66,045 | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (… |
+| 14 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +142 / 7,395 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… |
+| 15 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | TypeScript | +1,281 / 112,229 | The best way to control Claude Code, Codex and more from any computer or phone |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 15 | [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) | TypeScript | +435 / 8,350 | A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitr… |
-| 18 | [x119/OpenIHU](https://github.com/x119/OpenIHU) | Python | +37 / 226 | Take control of your Volvo. |
+| 8 | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | C | +281 / 3,752 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satell… |
+| 11 | [armanlife/arman-vpn-client](https://github.com/armanlife/arman-vpn-client) | Go | +340 / 2,471 | Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Moz… |
 
 ## 📌 On a Streak
 
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 3 days in a row (3 days total, best rank #1)
-- [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) — 3 days in a row (3 days total, best rank #1)
-- [earendil-works/pi](https://github.com/earendil-works/pi) — 3 days in a row (3 days total, best rank #5)
-- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 3 days in a row (3 days total, best rank #4)
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 3 days in a row (9 days total, best rank #1)
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — 4 days in a row (10 days total, best rank #1)
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — 4 days in a row (4 days total, best rank #1)
+- [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) — 4 days in a row (4 days total, best rank #4)
 
 ---
 

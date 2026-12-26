@@ -1,6 +1,13 @@
 {
  "boards": {
   "all": {
+   "0x0funky/agent-sprite-forge": {
+    "best_rank": 14,
+    "days": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "streak": 1
+   },
    "0x4m4/hexstrike-ai": {
     "best_rank": 10,
     "days": 1,
@@ -52,10 +59,10 @@
    },
    "BerriAI/litellm": {
     "best_rank": 7,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-10-10",
-    "last_seen": "2026-12-25",
-    "streak": 1
+    "last_seen": "2026-12-26",
+    "streak": 2
    },
    "BitterSecurity/Decepticon": {
     "best_rank": 1,
@@ -147,6 +154,13 @@
     "first_seen": "2026-11-02",
     "last_seen": "2026-11-03",
     "streak": 2
+   },
+   "Gamer92000/echo-dot-assist": {
+    "best_rank": 8,
+    "days": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "streak": 1
    },
    "Genymobile/scrcpy": {
     "best_rank": 13,
@@ -534,11 +548,11 @@
     "streak": 1
    },
    "Thysrael/Horizon": {
-    "best_rank": 15,
-    "days": 2,
+    "best_rank": 1,
+    "days": 3,
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-25",
-    "streak": 1
+    "last_seen": "2026-12-26",
+    "streak": 2
    },
    "Tracer-Cloud/opensre": {
     "best_rank": 13,
@@ -647,10 +661,10 @@
    },
    "alibaba/open-code-review": {
     "best_rank": 1,
-    "days": 9,
+    "days": 10,
     "first_seen": "2026-10-10",
-    "last_seen": "2026-12-25",
-    "streak": 3
+    "last_seen": "2026-12-26",
+    "streak": 4
    },
    "andrewyng/openworker": {
     "best_rank": 3,
@@ -764,6 +778,13 @@
     "last_seen": "2026-12-19",
     "streak": 3
    },
+   "armanlife/arman-vpn-client": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "streak": 1
+   },
    "ashhart/TensorFold": {
     "best_rank": 7,
     "days": 2,
@@ -875,6 +896,20 @@
     "first_seen": "2026-10-07",
     "last_seen": "2026-12-04",
     "streak": 15
+   },
+   "ccch1mneyyy/dsh-Go": {
+    "best_rank": 2,
+    "days": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "streak": 1
+   },
+   "ccch1mneyyy/dsh-TUI": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "streak": 1
    },
    "chrislgarry/Apollo-11": {
     "best_rank": 8,
@@ -1221,10 +1256,10 @@
    },
    "google-gemini/demolab": {
     "best_rank": 2,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "streak": 1
+    "last_seen": "2026-12-26",
+    "streak": 2
    },
    "google-gemini/gemini-cli": {
     "best_rank": 8,
@@ -1438,10 +1473,10 @@
    },
    "kalil0321/reverse-api-engineer": {
     "best_rank": 4,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25",
-    "streak": 3
+    "last_seen": "2026-12-26",
+    "streak": 4
    },
    "karpathy/nanochat": {
     "best_rank": 14,
@@ -1655,9 +1690,9 @@
    },
    "mlflow/mlflow": {
     "best_rank": 1,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "streak": 1
    },
    "mongodb/mongo": {
@@ -1718,10 +1753,10 @@
    },
    "nextlevelbuilder/ui-ux-pro-max-skill": {
     "best_rank": 1,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-25",
-    "streak": 3
+    "last_seen": "2026-12-26",
+    "streak": 4
    },
    "nginx/nginx": {
     "best_rank": 7,
@@ -1865,10 +1900,10 @@
    },
    "pingdotgg/t3code": {
     "best_rank": 4,
-    "days": 7,
+    "days": 8,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-25",
-    "streak": 1
+    "last_seen": "2026-12-26",
+    "streak": 2
    },
    "pollen-robotics/microduck": {
     "best_rank": 5,
@@ -1913,11 +1948,11 @@
     "streak": 1
    },
    "pydantic/monty": {
-    "best_rank": 16,
-    "days": 1,
+    "best_rank": 10,
+    "days": 2,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "streak": 1
+    "last_seen": "2026-12-26",
+    "streak": 2
    },
    "pydantic/pydantic": {
     "best_rank": 2,
@@ -2138,10 +2173,10 @@
    },
    "thesysdev/openui": {
     "best_rank": 3,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-09",
-    "streak": 5
+    "last_seen": "2026-12-26",
+    "streak": 1
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
