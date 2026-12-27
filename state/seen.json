@@ -2,11 +2,11 @@
  "boards": {
   "all": {
    "0x0funky/agent-sprite-forge": {
-    "best_rank": 14,
-    "days": 1,
+    "best_rank": 2,
+    "days": 2,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-26",
-    "streak": 1
+    "last_seen": "2026-12-27",
+    "streak": 2
    },
    "0x4m4/hexstrike-ai": {
     "best_rank": 10,
@@ -498,6 +498,13 @@
     "last_seen": "2026-10-10",
     "streak": 1
    },
+   "RxinnotRstar/Rxinns-video-museum": {
+    "best_rank": 13,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "streak": 1
+   },
    "SnailSploit/Claude-Red": {
     "best_rank": 6,
     "days": 2,
@@ -549,10 +556,10 @@
    },
    "Thysrael/Horizon": {
     "best_rank": 1,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-26",
-    "streak": 2
+    "last_seen": "2026-12-27",
+    "streak": 3
    },
    "Tracer-Cloud/opensre": {
     "best_rank": 13,
@@ -645,6 +652,13 @@
     "last_seen": "2026-12-21",
     "streak": 1
    },
+   "agegr/pi-web": {
+    "best_rank": 15,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "streak": 1
+   },
    "akitaonrails/ai-memory": {
     "best_rank": 3,
     "days": 4,
@@ -661,10 +675,10 @@
    },
    "alibaba/open-code-review": {
     "best_rank": 1,
-    "days": 10,
+    "days": 11,
     "first_seen": "2026-10-10",
-    "last_seen": "2026-12-26",
-    "streak": 4
+    "last_seen": "2026-12-27",
+    "streak": 5
    },
    "andrewyng/openworker": {
     "best_rank": 3,
@@ -706,6 +720,13 @@
     "days": 2,
     "first_seen": "2026-10-18",
     "last_seen": "2026-10-20",
+    "streak": 1
+   },
+   "anthropics/claude-code-action": {
+    "best_rank": 6,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
     "streak": 1
    },
    "anthropics/claude-plugins-official": {
@@ -1163,6 +1184,13 @@
     "last_seen": "2026-12-12",
     "streak": 2
    },
+   "future-agi/future-agi": {
+    "best_rank": 10,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "streak": 1
+   },
    "garrytan/gbrain": {
     "best_rank": 6,
     "days": 1,
@@ -1256,10 +1284,10 @@
    },
    "google-gemini/demolab": {
     "best_rank": 2,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-26",
-    "streak": 2
+    "last_seen": "2026-12-27",
+    "streak": 3
    },
    "google-gemini/gemini-cli": {
     "best_rank": 8,
@@ -1302,6 +1330,13 @@
     "first_seen": "2026-12-20",
     "last_seen": "2026-12-23",
     "streak": 4
+   },
+   "google/or-tools": {
+    "best_rank": 4,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "streak": 1
    },
    "google/skills": {
     "best_rank": 3,
@@ -1473,10 +1508,10 @@
    },
    "kalil0321/reverse-api-engineer": {
     "best_rank": 4,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-26",
-    "streak": 4
+    "last_seen": "2026-12-27",
+    "streak": 5
    },
    "karpathy/nanochat": {
     "best_rank": 14,
@@ -1627,10 +1662,10 @@
    },
    "meta/astryx": {
     "best_rank": 1,
-    "days": 6,
+    "days": 7,
     "first_seen": "2026-11-08",
-    "last_seen": "2026-11-13",
-    "streak": 6
+    "last_seen": "2026-12-27",
+    "streak": 1
    },
    "michael-denyer/pstack-claude": {
     "best_rank": 11,
@@ -1753,10 +1788,10 @@
    },
    "nextlevelbuilder/ui-ux-pro-max-skill": {
     "best_rank": 1,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-12-23",
-    "last_seen": "2026-12-26",
-    "streak": 4
+    "last_seen": "2026-12-27",
+    "streak": 5
    },
    "nginx/nginx": {
     "best_rank": 7,
@@ -1840,6 +1875,13 @@
     "days": 1,
     "first_seen": "2026-12-15",
     "last_seen": "2026-12-15",
+    "streak": 1
+   },
+   "opendatalab/MinerU": {
+    "best_rank": 14,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
     "streak": 1
    },
    "openhackai/OpenHack": {
@@ -2052,6 +2094,13 @@
     "last_seen": "2026-12-20",
     "streak": 1
    },
+   "sergebulaev/linkedin-skills": {
+    "best_rank": 11,
+    "days": 1,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "streak": 1
+   },
    "shadcn/improve": {
     "best_rank": 4,
     "days": 1,
@@ -2173,10 +2222,10 @@
    },
    "thesysdev/openui": {
     "best_rank": 3,
-    "days": 6,
+    "days": 7,
     "first_seen": "2026-12-05",
-    "last_seen": "2026-12-26",
-    "streak": 1
+    "last_seen": "2026-12-27",
+    "streak": 2
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
