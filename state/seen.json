@@ -3,10 +3,10 @@
   "all": {
    "0x0funky/agent-sprite-forge": {
     "best_rank": 2,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-27",
-    "streak": 2
+    "last_seen": "2026-12-28",
+    "streak": 3
    },
    "0x4m4/hexstrike-ai": {
     "best_rank": 10,
@@ -204,6 +204,13 @@
     "last_seen": "2026-12-23",
     "streak": 2
    },
+   "HeyPuter/everything": {
+    "best_rank": 10,
+    "days": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "streak": 1
+   },
    "HiveForensics-AI/knolo-core": {
     "best_rank": 2,
     "days": 3,
@@ -400,6 +407,13 @@
     "last_seen": "2026-12-20",
     "streak": 2
    },
+   "NVIDIA/warp": {
+    "best_rank": 13,
+    "days": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "streak": 1
+   },
    "NationalSecurityAgency/ghidra": {
     "best_rank": 9,
     "days": 2,
@@ -450,10 +464,10 @@
     "streak": 1
    },
    "Panniantong/Agent-Reach": {
-    "best_rank": 6,
-    "days": 3,
+    "best_rank": 3,
+    "days": 4,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-10-27",
+    "last_seen": "2026-12-28",
     "streak": 1
    },
    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
@@ -556,10 +570,10 @@
    },
    "Thysrael/Horizon": {
     "best_rank": 1,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-27",
-    "streak": 3
+    "last_seen": "2026-12-28",
+    "streak": 4
    },
    "Tracer-Cloud/opensre": {
     "best_rank": 13,
@@ -653,11 +667,11 @@
     "streak": 1
    },
    "agegr/pi-web": {
-    "best_rank": 15,
-    "days": 1,
+    "best_rank": 11,
+    "days": 2,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "streak": 1
+    "last_seen": "2026-12-28",
+    "streak": 2
    },
    "akitaonrails/ai-memory": {
     "best_rank": 3,
@@ -1284,10 +1298,10 @@
    },
    "google-gemini/demolab": {
     "best_rank": 2,
-    "days": 3,
+    "days": 4,
     "first_seen": "2026-12-25",
-    "last_seen": "2026-12-27",
-    "streak": 3
+    "last_seen": "2026-12-28",
+    "streak": 4
    },
    "google-gemini/gemini-cli": {
     "best_rank": 8,
@@ -1333,10 +1347,10 @@
    },
    "google/or-tools": {
     "best_rank": 4,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "streak": 1
+    "last_seen": "2026-12-28",
+    "streak": 2
    },
    "google/skills": {
     "best_rank": 3,
@@ -1588,6 +1602,13 @@
     "days": 2,
     "first_seen": "2026-10-23",
     "last_seen": "2026-10-25",
+    "streak": 1
+   },
+   "lusor-ai/lusor": {
+    "best_rank": 12,
+    "days": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
     "streak": 1
    },
    "lyogavin/airllm": {
@@ -1877,12 +1898,19 @@
     "last_seen": "2026-12-15",
     "streak": 1
    },
-   "opendatalab/MinerU": {
-    "best_rank": 14,
+   "openai/whisper": {
+    "best_rank": 8,
     "days": 1,
-    "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
     "streak": 1
+   },
+   "opendatalab/MinerU": {
+    "best_rank": 6,
+    "days": 2,
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
+    "streak": 2
    },
    "openhackai/OpenHack": {
     "best_rank": 3,
@@ -2095,11 +2123,11 @@
     "streak": 1
    },
    "sergebulaev/linkedin-skills": {
-    "best_rank": 11,
-    "days": 1,
+    "best_rank": 4,
+    "days": 2,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-27",
-    "streak": 1
+    "last_seen": "2026-12-28",
+    "streak": 2
    },
    "shadcn/improve": {
     "best_rank": 4,
@@ -2414,6 +2442,13 @@
     "days": 3,
     "first_seen": "2026-10-14",
     "last_seen": "2026-12-12",
+    "streak": 1
+   },
+   "yushui2022/Moltskin-Browser": {
+    "best_rank": 9,
+    "days": 1,
+    "first_seen": "2026-12-28",
+    "last_seen": "2026-12-28",
     "streak": 1
    },
    "zed-industries/gpui": {
