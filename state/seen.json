@@ -2,11 +2,11 @@
  "boards": {
   "all": {
    "0x0funky/agent-sprite-forge": {
-    "best_rank": 2,
-    "days": 3,
+    "best_rank": 1,
+    "days": 4,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-28",
-    "streak": 3
+    "last_seen": "2026-12-29",
+    "streak": 4
    },
    "0x4m4/hexstrike-ai": {
     "best_rank": 10,
@@ -66,10 +66,10 @@
    },
    "BitterSecurity/Decepticon": {
     "best_rank": 1,
-    "days": 7,
+    "days": 8,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-18",
-    "streak": 3
+    "last_seen": "2026-12-29",
+    "streak": 1
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 1,
@@ -408,11 +408,11 @@
     "streak": 2
    },
    "NVIDIA/warp": {
-    "best_rank": 13,
-    "days": 1,
+    "best_rank": 5,
+    "days": 2,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
-    "streak": 1
+    "last_seen": "2026-12-29",
+    "streak": 2
    },
    "NationalSecurityAgency/ghidra": {
     "best_rank": 9,
@@ -465,10 +465,10 @@
    },
    "Panniantong/Agent-Reach": {
     "best_rank": 3,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-28",
-    "streak": 1
+    "last_seen": "2026-12-29",
+    "streak": 2
    },
    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "best_rank": 5,
@@ -570,10 +570,10 @@
    },
    "Thysrael/Horizon": {
     "best_rank": 1,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-28",
-    "streak": 4
+    "last_seen": "2026-12-29",
+    "streak": 5
    },
    "Tracer-Cloud/opensre": {
     "best_rank": 13,
@@ -1347,10 +1347,10 @@
    },
    "google/or-tools": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
-    "streak": 2
+    "last_seen": "2026-12-29",
+    "streak": 3
    },
    "google/skills": {
     "best_rank": 3,
@@ -1605,11 +1605,11 @@
     "streak": 1
    },
    "lusor-ai/lusor": {
-    "best_rank": 12,
-    "days": 1,
+    "best_rank": 6,
+    "days": 2,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
-    "streak": 1
+    "last_seen": "2026-12-29",
+    "streak": 2
    },
    "lyogavin/airllm": {
     "best_rank": 7,
@@ -1907,10 +1907,10 @@
    },
    "opendatalab/MinerU": {
     "best_rank": 6,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
-    "streak": 2
+    "last_seen": "2026-12-29",
+    "streak": 3
    },
    "openhackai/OpenHack": {
     "best_rank": 3,
@@ -2124,10 +2124,10 @@
    },
    "sergebulaev/linkedin-skills": {
     "best_rank": 4,
-    "days": 2,
+    "days": 3,
     "first_seen": "2026-12-27",
-    "last_seen": "2026-12-28",
-    "streak": 2
+    "last_seen": "2026-12-29",
+    "streak": 3
    },
    "shadcn/improve": {
     "best_rank": 4,
@@ -2254,6 +2254,13 @@
     "first_seen": "2026-12-05",
     "last_seen": "2026-12-27",
     "streak": 2
+   },
+   "thisnick/agent-wechat": {
+    "best_rank": 3,
+    "days": 1,
+    "first_seen": "2026-12-29",
+    "last_seen": "2026-12-29",
+    "streak": 1
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
@@ -2445,11 +2452,11 @@
     "streak": 1
    },
    "yushui2022/Moltskin-Browser": {
-    "best_rank": 9,
-    "days": 1,
+    "best_rank": 8,
+    "days": 2,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
-    "streak": 1
+    "last_seen": "2026-12-29",
+    "streak": 2
    },
    "zed-industries/gpui": {
     "best_rank": 2,

@@ -1,52 +1,51 @@
-# 🔭 GitHub Trending Radar — 2026-12-28
+# 🔭 GitHub Trending Radar — 2026-12-29
 
-13 trending · 11 AI-related · 5 new today
+11 trending · 10 AI-related · 1 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 8 | 🤖 [openai/whisper](https://github.com/openai/whisper) | Python | +204 / 116,275 | Robust Speech Recognition via Large-Scale Weak Supervision |
-| 9 | 🤖 [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +227 / 1,140 | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles… |
-| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +1,529 / 14,408 | We're rebuilding and open-sourcing the world’s software from scratch. |
-| 12 | 🤖 [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | +58 / 1,714 | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
-| 13 | 🤖 [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +230 / 8,066 | A Python framework for GPU-accelerated simulation, robotics, and machine learning. |
+| 3 | 🤖 [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +841 / 3,477 | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +227 / 1,140 | +20% in a day | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles… |
-| [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +1,529 / 14,408 | +11% in a day | We're rebuilding and open-sourcing the world’s software from scratch. |
+| [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | +920 / 2,581 | +36% in a day | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
+| [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +532 / 1,677 | +32% in a day | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles… |
+| [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +841 / 3,477 | +24% in a day | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信… |
+| [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,492 / 10,686 | +14% in a day | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… |
+| [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +910 / 8,908 | +10% in a day | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding Lin… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,579 / 20,996 | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI … |
-| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +770 / 8,947 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… |
-| 3 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +1,913 / 126,639 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTub… |
-| 4 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +675 / 8,031 | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding Lin… |
-| 6 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +963 / 87,146 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for y… |
-| 7 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | +504 / 11,290 | Skills, prompts, and scripts used to build and reproduce Gemini model demos |
-| 8 | [openai/whisper](https://github.com/openai/whisper) | Python | +204 / 116,275 | Robust Speech Recognition via Large-Scale Weak Supervision |
-| 9 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +227 / 1,140 | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles… |
-| 11 | [agegr/pi-web](https://github.com/agegr/pi-web) | TypeScript | +200 / 9,511 | Web UI for the pi coding agent |
-| 12 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | +58 / 1,714 | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
-| 13 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +230 / 8,066 | A Python framework for GPU-accelerated simulation, robotics, and machine learning. |
+| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,492 / 10,686 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… |
+| 2 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | Python | +1,853 / 22,625 | 📡 Your personal AI news radar. Less noise, more signal. \| 用 AI 构建你专属的新闻雷达 |
+| 3 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | Rust | +841 / 3,477 | Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信… |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | +1,546 / 28,184 | Autonomous Hacking Agent for Red Team |
+| 5 | [NVIDIA/warp](https://github.com/NVIDIA/warp) | Python | +680 / 8,674 | A Python framework for GPU-accelerated simulation, robotics, and machine learning. |
+| 6 | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | TypeScript | +920 / 2,581 | Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. |
+| 8 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | Python | +532 / 1,677 | Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles… |
+| 9 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Python | +2,232 / 128,595 | Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTub… |
+| 10 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +1,071 / 88,290 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for y… |
+| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | Python | +910 / 8,908 | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding Lin… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 5 | [google/or-tools](https://github.com/google/or-tools) | C++ | +649 / 15,942 | Google's Operations Research tools: |
-| 10 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | JavaScript | +1,529 / 14,408 | We're rebuilding and open-sourcing the world’s software from scratch. |
+| 7 | [google/or-tools](https://github.com/google/or-tools) | C++ | +605 / 16,514 | Google's Operations Research tools: |
 
 ## 📌 On a Streak
 
-- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 4 days in a row (5 days total, best rank #1)
-- [google-gemini/demolab](https://github.com/google-gemini/demolab) — 4 days in a row (4 days total, best rank #2)
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 3 days in a row (3 days total, best rank #2)
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon) — 5 days in a row (6 days total, best rank #1)
+- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 4 days in a row (4 days total, best rank #1)
+- [google/or-tools](https://github.com/google/or-tools) — 3 days in a row (3 days total, best rank #4)
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — 3 days in a row (3 days total, best rank #6)
+- [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — 3 days in a row (3 days total, best rank #4)
 
 ---
 
