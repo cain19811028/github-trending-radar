@@ -3,10 +3,10 @@
   "all": {
    "0x0funky/agent-sprite-forge": {
     "best_rank": 1,
-    "days": 4,
+    "days": 5,
     "first_seen": "2026-12-26",
-    "last_seen": "2026-12-29",
-    "streak": 4
+    "last_seen": "2026-12-30",
+    "streak": 5
    },
    "0x4m4/hexstrike-ai": {
     "best_rank": 10,
@@ -66,10 +66,10 @@
    },
    "BitterSecurity/Decepticon": {
     "best_rank": 1,
-    "days": 8,
+    "days": 9,
     "first_seen": "2026-12-07",
-    "last_seen": "2026-12-29",
-    "streak": 1
+    "last_seen": "2026-12-30",
+    "streak": 2
    },
    "ChromeDevTools/chrome-devtools-mcp": {
     "best_rank": 1,
@@ -206,9 +206,9 @@
    },
    "HeyPuter/everything": {
     "best_rank": 10,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "streak": 1
    },
    "HiveForensics-AI/knolo-core": {
@@ -430,10 +430,10 @@
    },
    "NousResearch/hermes-agent": {
     "best_rank": 3,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-12-11",
-    "last_seen": "2026-12-16",
-    "streak": 4
+    "last_seen": "2026-12-30",
+    "streak": 1
    },
    "Nutlope/hallmark": {
     "best_rank": 1,
@@ -465,10 +465,10 @@
    },
    "Panniantong/Agent-Reach": {
     "best_rank": 3,
-    "days": 5,
+    "days": 6,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-12-29",
-    "streak": 2
+    "last_seen": "2026-12-30",
+    "streak": 3
    },
    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "best_rank": 5,
@@ -570,10 +570,10 @@
    },
    "Thysrael/Horizon": {
     "best_rank": 1,
-    "days": 6,
+    "days": 7,
     "first_seen": "2026-11-05",
-    "last_seen": "2026-12-29",
-    "streak": 5
+    "last_seen": "2026-12-30",
+    "streak": 6
    },
    "Tracer-Cloud/opensre": {
     "best_rank": 13,
@@ -1464,6 +1464,13 @@
     "last_seen": "2026-12-21",
     "streak": 2
    },
+   "infiniflow/ragflow": {
+    "best_rank": 6,
+    "days": 1,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "streak": 1
+   },
    "jackwener/OpenCLI": {
     "best_rank": 12,
     "days": 2,
@@ -1662,10 +1669,10 @@
    },
    "mattpocock/skills": {
     "best_rank": 1,
-    "days": 21,
+    "days": 22,
     "first_seen": "2026-10-07",
-    "last_seen": "2026-12-20",
-    "streak": 5
+    "last_seen": "2026-12-30",
+    "streak": 1
    },
    "max-sixty/worktrunk": {
     "best_rank": 2,
@@ -1956,10 +1963,10 @@
    },
    "pbakaus/impeccable": {
     "best_rank": 2,
-    "days": 10,
+    "days": 11,
     "first_seen": "2026-10-05",
-    "last_seen": "2026-11-01",
-    "streak": 8
+    "last_seen": "2026-12-30",
+    "streak": 1
    },
    "php/php-src": {
     "best_rank": 1,
@@ -2150,6 +2157,13 @@
     "last_seen": "2026-11-11",
     "streak": 4
    },
+   "shinyobjectz/raea": {
+    "best_rank": 5,
+    "days": 1,
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "streak": 1
+   },
    "shiyu-coder/Kronos": {
     "best_rank": 3,
     "days": 8,
@@ -2257,10 +2271,10 @@
    },
    "thisnick/agent-wechat": {
     "best_rank": 3,
-    "days": 1,
+    "days": 2,
     "first_seen": "2026-12-29",
-    "last_seen": "2026-12-29",
-    "streak": 1
+    "last_seen": "2026-12-30",
+    "streak": 2
    },
    "toeverything/AFFiNE": {
     "best_rank": 14,
