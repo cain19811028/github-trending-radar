@@ -1,47 +1,53 @@
-# 🔭 GitHub Trending Radar — 2027-01-01
+# 🔭 GitHub Trending Radar — 2027-01-02
 
-11 trending · 8 AI-related · 4 new today
+15 trending · 10 AI-related · 5 new today
 
 ## 🆕 New Today
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 5 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +152 / 42,921 | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
-| 8 | 🤖 [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | +35 / 8,747 | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
-| 9 | 🤖 [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Python | +376 / 88,262 | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With … |
-| 11 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | +213 / 28,031 | See, listen, and speak while thinking and acting. |
+| 4 | 🤖 [t8y2/motty](https://github.com/t8y2/motty) | Go | +124 / 6,893 | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go deskt… |
+| 9 | [google/osv-scanner](https://github.com/google/osv-scanner) | Go | +144 / 12,623 | Vulnerability scanner written in Go which uses the data provided by https://osv.dev |
+| 10 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | Rust | +161 / 73,603 | Truly independent web browser |
+| 12 | 🤖 [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | Python | +195 / 14,743 | Build voice agents with open-source models |
+| 15 | 🤖 [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | JavaScript | +397 / 56,668 | The largest open-source library of animated, interactive, and customizable React & Next.j… |
 
 ## 🚀 Breakouts
 
 | Repo | Language | ⭐ Today / Total | Why | Description |
 |---|---|---|---|---|
-| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,774 / 7,746 | +23% in a day | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh… |
+| [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,564 / 9,525 | +16% in a day | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh… |
 
 ## 🤖 AI Spotlight
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 1 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | Python | +1,260 / 15,922 | Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole… |
-| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,489 / 363,584 | Skills for Real Engineers. Straight from my .agents directory. |
-| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +207 / 55,990 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, i… |
-| 4 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | Python | +968 / 90,562 | Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for y… |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +1,189 / 227,339 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your a… |
-| 7 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | TypeScript | +318 / 9,538 | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games … |
-| 8 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | +35 / 8,747 | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
-| 9 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Python | +376 / 88,262 | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With … |
+| 2 | [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | +1,051 / 364,786 | Skills for Real Engineers. Straight from my .agents directory. |
+| 3 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | +909 / 228,320 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your a… |
+| 4 | [t8y2/motty](https://github.com/t8y2/motty) | Go | +124 / 6,893 | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go deskt… |
+| 5 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | +45 / 42,460 | Hundreds of models & providers. One command to find what runs on your hardware. |
+| 7 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | +444 / 56,449 | Shannon is an AI pentester for web applications and APIs. It analyzes your source code, i… |
+| 11 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | +200 / 86,587 | Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1… |
+| 12 | [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | Python | +195 / 14,743 | Build voice agents with open-source models |
+| 13 | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | Go | +309 / 9,126 | 🪓 An orchestration engine for background tasks, AI agents, and durable workflows |
+| 14 | [NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Python | +177 / 5,851 | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, secur… |
+| 15 | [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | JavaScript | +397 / 56,668 | The largest open-source library of animated, interactive, and customizable React & Next.j… |
 
 ## 💎 Non-AI Gems
 
 | # | Repo | Language | ⭐ Today / Total | Description |
 |---|---|---|---|---|
-| 5 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +152 / 42,921 | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
-| 10 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,774 / 7,746 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh… |
-| 11 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | +213 / 28,031 | See, listen, and speak while thinking and acting. |
+| 1 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | Rust | +1,564 / 9,525 | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh… |
+| 6 | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | Python | +362 / 28,365 | See, listen, and speak while thinking and acting. |
+| 8 | [soxoj/maigret](https://github.com/soxoj/maigret) | Python | +684 / 43,742 | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 9 | [google/osv-scanner](https://github.com/google/osv-scanner) | Go | +144 / 12,623 | Vulnerability scanner written in Go which uses the data provided by https://osv.dev |
+| 10 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | Rust | +161 / 73,603 | Truly independent web browser |
 
 ## 📌 On a Streak
 
-- [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) — 7 days in a row (7 days total, best rank #1)
-- [mattpocock/skills](https://github.com/mattpocock/skills) — 3 days in a row (24 days total, best rank #1)
+- [mattpocock/skills](https://github.com/mattpocock/skills) — 4 days in a row (25 days total, best rank #1)
+- [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) — 3 days in a row (3 days total, best rank #1)
+- [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — 3 days in a row (18 days total, best rank #3)
 
 ---
 
